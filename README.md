@@ -4,8 +4,8 @@
 
 Language models organize the world by probability. Search organizes it by popularity. Both treat the unusual mix of interests that makes a person who they are as noise. Human Taxonomy gives a model the structure it is missing: it tells the model what kind of thing someone means before it answers.
 
-- **13 categories · 136 codes · 1,360 seed terms**
-- One JSON file, about 78 KB, small enough to put in a single LLM prompt
+- **14 categories · 144 codes · 1,440 seed terms**
+- One JSON file, about 82 KB, small enough to put in a single LLM prompt
 - Data released under **CC BY 4.0**, code under **MIT**
 
 Browse every code at **[humanfield.ai](https://humanfield.ai)**.
@@ -42,21 +42,22 @@ curl -O https://raw.githubusercontent.com/humanfieldai/human-taxonomy/main/dist/
 | 5 | Matter | 7 | Raw, organic, chemical, engineered, non-solid and particle matter, and food |
 | 6 | Nature | 3 | Animals, plants, fungi and microorganisms as living things |
 | 7 | Era | 7 | Design movements, historical periods, deep time, subcultures, life-stage memories |
-| 8 | Theory | 8 | Philosophies, law, classification, felt states, notation, critical theory, slang, languages |
+| 8 | Theory | 7 | Philosophies, law, classification, notation, critical theory, slang, languages |
 | 9 | Persona | 18 | Occupations, archetypes and kinds of public figure |
 | 10 | Event | 7 | Shows, gatherings, sport, operations, natural and human-caused events, conflicts |
 | 11 | Pursuit | 31 | Hobbies, practices and lifestyle habits |
 | 12 | Field | 12 | Academic disciplines and economic concepts |
 | 13 | Technology | 9 | Software, devices, AI, infrastructure, hardware, platforms, digital assets |
+| 14 | Feeling | 9 | Joy, love, awe, nostalgia, sadness, fear, anger, calm, bodily sensation |
 
 ## The shape of a code
 
 ```json
 {
-  "code": "8D",
-  "name": "Somatic, Emotional & Felt States",
-  "definition": "Abstract emotional states, somatic body feelings, visceral internal sensations, and felt psychological conditions.",
-  "seeds": ["somatic", "emotion", "grief", "euphoria", "anxiety", "sensation", "comfort", "feeling", "melancholy", "ache"]
+  "code": "14D",
+  "name": "Nostalgia & Longing",
+  "definition": "Bittersweet feelings directed at the past or at something absent, such as nostalgia, homesickness and yearning. The periods and memories themselves are in 7F.",
+  "seeds": ["nostalgia", "longing", "wistfulness", "homesickness", "saudade", "bittersweet", "sentimentality", "missing someone", "yearning", "poignancy"]
 }
 ```
 
@@ -116,6 +117,12 @@ Return 5 specific subtopics that belong to both codes at once.
 ## Choosing a code
 
 Some subjects appear in more than one category. Sports, for example, has a brand code (2E), a persona code (9H), an event code (10D) and a pursuit code (11A). **Code the role the thing plays:** a company is a Brand, a person is a Persona, an activity someone does is a Pursuit, a creative work is Media.
+
+**Feelings are a facet, not a topic.** A Feeling code (14) is meant to sit beside other codes: fishing, ice cream and Bach remembered from childhood is 11X + 11D + 3C + 14D. Use one when the feeling is part of what the person means.
+
+## Responsible use
+
+Category 14 classifies feelings that people express or ask about. Use it to understand what someone means, not to profile them. Don't use it to infer a person's emotional state from biometric or behavioral data without their consent, or to target people at emotionally vulnerable moments.
 
 ## Stability
 

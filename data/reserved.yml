@@ -1,4 +1,6 @@
 # Codes that must never be assigned. Codes are never renumbered or reused:
-# if a code is ever retired, it moves here so its meaning is not given to anything else.
+# if a code is retired, it moves here with a note, so its meaning is never given to anything else.
 policy: Codes are never renumbered or reused. A reserved code is never assigned a different meaning.
-reserved: []
+reserved:
+- code: 8D
+  note: "Somatic, Emotional & Felt States. Retired in 1.0.0-rc.2; its scope moved to category 14 Feeling (14A to 14I)."

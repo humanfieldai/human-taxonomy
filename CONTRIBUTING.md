@@ -28,7 +28,7 @@ The same checks run automatically on every pull request.
 
 ## Rules the build enforces
 
-- **Codes are permanent.** Never remove, renumber or repurpose a published code. To retire one, add it to `data/reserved.yml` and keep its entry.
+- **Codes are permanent.** Never remove, renumber or repurpose a published code. To retire one, remove it from its category and add it to `data/reserved.yml` with a note saying where its meaning went. The number is never reused.
 - A code's number matches its category: `11X` lives in category 11.
 - New codes take the next free letter in their category.
 - Every code has a name, a definition and exactly **ten** seeds.

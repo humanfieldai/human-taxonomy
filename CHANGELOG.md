@@ -4,6 +4,19 @@ All notable changes to Human Taxonomy are listed here. Versions follow semantic 
 a **major** version may only add or clarify (codes are never removed), a **minor** version adds codes,
 and a **patch** fixes seeds and definitions.
 
+## 1.0.0-rc.2 (2026-12-14)
+
+### Added
+- Category **14 Feeling**: 14A Joy & Delight · 14B Love & Connection · 14C Awe & Wonder · 14D Nostalgia & Longing · 14E Sadness & Grief · 14F Fear, Anxiety & Suspense · 14G Anger & Frustration · 14H Calm & Comfort · 14I Bodily & Somatic Sensation
+- Responsible-use guidance for Feeling codes in the README
+
+### Retired
+- **8D Somatic, Emotional & Felt States.** Emotion was filed under Theory; it now has its own category. 8D is reserved and will never be reused. Map 8D to the matching 14 code (bodily sensations to 14I).
+
+### Changed
+- `reserved` in taxonomy.json is now a list of `{code, note}` objects
+- The build allows a published code to leave only when it is listed in `data/reserved.yml`
+
 ## 1.0.0-rc.1 (2026-12-14)
 
 First public release candidate, based on the internal v.1 taxonomy.
