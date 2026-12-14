@@ -1,0 +1,112 @@
+# Human Taxonomy · category 9: Persona
+# Source of truth. Edit here, then run: python scripts/build.py
+id: 9
+name: Persona
+description: Occupational human roles, individual human figures, character archetypes, digital creators,
+  pop culture icons, authors, models, and identity actors
+codes:
+- code: 9A
+  name: High-Skilled Professions
+  definition: Specialized human vocations, professional practitioners, technical crafts, and skilled labor
+    trades.
+  seeds: [artisan, developer, engineer, chef, architect, physician, carpenter, vocation, profession, consultant]
+- code: 9B
+  name: Narrative & Character Archetypes
+  definition: Fictional characters, pop culture icons, story archetypes, mythological figures, and narrative
+    role models across literature, screen, and folklore.
+  seeds: [archetype, protagonist, antagonist, fictional character, pop culture icon, mythological figure,
+    villain, hero, avatar, sidekick]
+- code: 9C
+  name: Curators & Culture
+  definition: Cultural archivists, museum curators, tastemakers, institutional stewards, and preservation
+    gatekeepers.
+  seeds: [archivist, curator, tastemaker, museum director, gallerist, conservator, librarian, steward,
+    arts administrator, connoisseur]
+- code: 9D
+  name: Visual Artists & Designers
+  definition: Painters, sculptors, photographers, illustrators and designers as individual creative figures.
+  seeds: [painter, sculptor, photographer, illustrator, graphic designer, fashion designer, industrial
+      designer, muralist, printmaker, street artist]
+- code: 9E
+  name: Journalists & Commentators
+  definition: Reporters, editors, news anchors, columnists, critics and pundits as individual public figures,
+    distinct from literary authors (9Q).
+  seeds: [journalist, reporter, news anchor, columnist, editor in chief, foreign correspondent, critic,
+    pundit, broadcaster, investigative reporter]
+- code: 9F
+  name: Entertainment & Performing Figures
+  definition: Stage and screen performers, traditional film actors, theatrical actors, and entertainment
+    show-business figures.
+  seeds: [actor, performer, entertainer, stage actor, cast member, thespian, screen actor, comedian, film
+      star, broadway star]
+- code: 9G
+  name: Music & Recording Artists
+  definition: Vocalists, musicians, recording artists, band members, composers, and performing music figures.
+  seeds: [musician, vocalist, songwriter, recording artist, front person, band member, singer, instrumentalist,
+    rapper, composer]
+- code: 9H
+  name: Athletes & Sports
+  definition: Individual sports competitors, professional athletes, olympians, and competitive athletic
+    figures.
+  seeds: [athlete, competitor, sports person, olympian, all star, mvp, draft pick, pro career, medalist,
+    team captain]
+- code: 9I
+  name: Business, Tech & Innovation Figures
+  definition: Corporate executives, startup founders, tech pioneers, venture investors, and commercial
+    business leaders.
+  seeds: [entrepreneur, founder, executive, innovator, ceo, business leader, tech pioneer, startup founder,
+    investor, disruptor]
+- code: 9J
+  name: Political Figures
+  definition: Elected political leaders, government officials, diplomats, legislators, and public service
+    statesmen.
+  seeds: [statesman, legislator, diplomat, public official, mayor, governor, policy maker, cabinet, senator,
+    head of state]
+- code: 9K
+  name: Activists & Advocacy
+  definition: Social reformers, political campaigners, humanitarians, community organizers, and grassroots
+    movement leaders.
+  seeds: [advocate, campaigner, reformer, humanitarian, changemaker, movement leader, organizer, dissident,
+    crusader, grassroots]
+- code: 9L
+  name: Explorers & Adventurers
+  definition: Astronauts, polar explorers, mountaineers, navigators and adventurers known for exploration
+    and expeditions.
+  seeds: [astronaut, explorer, mountaineer, polar explorer, navigator, expedition leader, adventurer,
+    aviator, deep sea diver, wilderness guide]
+- code: 9M
+  name: Military & Public Service Figures
+  definition: Soldiers, veterans, firefighters, police officers, paramedics and other uniformed public
+    servants as individual figures.
+  seeds: [soldier, veteran, firefighter, police officer, paramedic, general, sailor, marine, first responder,
+    coast guard]
+- code: 9N
+  name: Scientific & Academic Figures
+  definition: Research scientists, university professors, academic scholars, laboratory researchers, and
+    domain scholars.
+  seeds: [research scientist, university scholar, academic researcher, laboratory scientist, theoretical
+      physicist, scholarly investigator, academic author, field scientist, domain expert, tenured professor]
+- code: 9O
+  name: Religious & Spiritual Figures
+  definition: Ordained clergy, spiritual masters, theologians, monastics, priests, and religious leadership
+    figures.
+  seeds: [spiritual leader, religious cleric, monk, theologian, priest, spiritual master, mystic figure,
+    ordained minister, religious scholar, spiritual teacher]
+- code: 9P
+  name: Online Creators & Influencers
+  definition: Digital-native personalities, YouTubers, streamers, influencers, vloggers, podcast hosts,
+    and social media figures as individual public personas.
+  seeds: [youtuber, streamer, influencer, vlogger, content creator, podcaster, digital creator, social
+      media star, gaming creator, online personality]
+- code: 9Q
+  name: Authors & Literary Figures
+  definition: Novelists, poets, playwrights, essayists, and other individual writers recognized as literary
+    authorial figures — distinct from their published works and from journalists or academic writers.
+  seeds: [novelist, poet, playwright, essayist, literary author, wordsmith figure, storyteller, literary
+      icon, classic author, literary voice]
+- code: 9R
+  name: Models & Fashion Personalities
+  definition: High-fashion models, supermodels, runway icons, commercial print models, fashion ambassadors,
+    and style figures as individual public personas.
+  seeds: [supermodel, runway model, fashion ambassador, haute couture model, editorial model, cover model,
+    runway icon, fashion figure, model persona, style icon]

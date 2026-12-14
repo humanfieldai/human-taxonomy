@@ -1,0 +1,143 @@
+# Human Taxonomy
+
+**An open, faceted classification of human interest for AI systems.** By [Humanfield](https://humanfield.ai).
+
+Language models organize the world by probability. Search organizes it by popularity. Both treat the unusual mix of interests that makes a person who they are as noise. Human Taxonomy gives a model the structure it is missing: it tells the model what kind of thing someone means before it answers.
+
+- **13 categories · 136 codes · 1,360 seed terms**
+- One JSON file, about 78 KB, small enough to put in a single LLM prompt
+- Data released under **CC BY 4.0**, code under **MIT**
+
+Browse every code at **[humanfield.ai](https://humanfield.ai)**.
+
+---
+
+## Who this repository is for
+
+**Integrators** build Human Taxonomy into apps, agents and pipelines. You want stable files that don't change under you: use [`dist/`](dist/en/).
+
+**Taxonomists** improve the taxonomy itself: new codes, better seeds, clearer definitions. You work with the source of truth in [`data/`](data/) and open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Get the data
+
+| File | Format | Use it for |
+|---|---|---|
+| [`dist/en/taxonomy.json`](dist/en/taxonomy.json) | Full taxonomy: categories, codes, definitions, seeds | Apps, LLM prompts, classifiers |
+| [`dist/en/codes.csv`](dist/en/codes.csv) | One row per code, seeds joined with `\|` | Spreadsheets, pandas, databases |
+| [`dist/en/taxonomy.txt`](dist/en/taxonomy.txt) | `code<TAB>Category > Name` | Quick lookups, grep |
+| [`dist/en/categories.txt`](dist/en/categories.txt) | `id<TAB>Category` | Top-level lists |
+
+```bash
+curl -O https://raw.githubusercontent.com/humanfieldai/human-taxonomy/main/dist/en/taxonomy.json
+```
+
+## Categories
+
+| # | Category | Codes | What it covers |
+|---|---|---|---|
+| 1 | Place | 6 | Cities, landscapes, architecture, territories, cosmos, civic venues |
+| 2 | Brand | 15 | Companies and brands, by industry |
+| 3 | Media | 7 | Books, film and TV, music, visual art, games, digital media, folklore |
+| 4 | Assets | 6 | Financial, property, commodity, digital, intangible and collectible holdings |
+| 5 | Matter | 7 | Raw, organic, chemical, engineered, non-solid and particle matter, and food |
+| 6 | Nature | 3 | Animals, plants, fungi and microorganisms as living things |
+| 7 | Era | 7 | Design movements, historical periods, deep time, subcultures, life-stage memories |
+| 8 | Theory | 8 | Philosophies, law, classification, felt states, notation, critical theory, slang, languages |
+| 9 | Persona | 18 | Occupations, archetypes and kinds of public figure |
+| 10 | Event | 7 | Shows, gatherings, sport, operations, natural and human-caused events, conflicts |
+| 11 | Pursuit | 31 | Hobbies, practices and lifestyle habits |
+| 12 | Field | 12 | Academic disciplines and economic concepts |
+| 13 | Technology | 9 | Software, devices, AI, infrastructure, hardware, platforms, digital assets |
+
+## The shape of a code
+
+```json
+{
+  "code": "8D",
+  "name": "Somatic, Emotional & Felt States",
+  "definition": "Abstract emotional states, somatic body feelings, visceral internal sensations, and felt psychological conditions.",
+  "seeds": ["somatic", "emotion", "grief", "euphoria", "anxiety", "sensation", "comfort", "feeling", "melancholy", "ache"]
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `code` | Permanent identifier, such as `11D` |
+| `name` | Human-readable label |
+| `definition` | What belongs in the code, and often what doesn't |
+| `seeds` | Ten example terms. Examples, not an exhaustive list. |
+
+## Quick start
+
+**JavaScript**
+
+```js
+import tax from "./taxonomy.json" with { type: "json" };
+
+const byCode = Object.fromEntries(
+  tax.categories.flatMap(c => c.codes.map(x => [x.code, x]))
+);
+
+byCode["11D"].name; // "Culinary & Beverage"
+```
+
+**Python**
+
+```python
+import json
+
+tax = json.load(open("taxonomy.json"))
+by_code = {x["code"]: x for c in tax["categories"] for x in c["codes"]}
+
+by_code["11D"]["name"]  # "Culinary & Beverage"
+```
+
+**Classify with an LLM**
+
+```text
+Classify the query using Human Taxonomy v1.
+Return up to 3 codes, most specific first,
+as JSON: [{"code": "...", "why": "..."}]
+
+Codes:
+{{taxonomy.json}}
+
+Query: "slow fermentation in cold cellars"
+```
+
+**Compound discovery: pair two codes**
+
+```text
+Using Human Taxonomy v1, resolve the concept "mushroom" through the
+intersection of 11D Culinary & Beverage and 6C Fungi & Microorganisms.
+Return 5 specific subtopics that belong to both codes at once.
+```
+
+## Choosing a code
+
+Some subjects appear in more than one category. Sports, for example, has a brand code (2E), a persona code (9H), an event code (10D) and a pursuit code (11A). **Code the role the thing plays:** a company is a Brand, a person is a Persona, an activity someone does is a Pursuit, a creative work is Media.
+
+## Stability
+
+- **Codes are permanent.** A published code is never renumbered, removed or given a different meaning. The build fails if one disappears.
+- Retired codes move to [`data/reserved.yml`](data/reserved.yml) so their meaning is never reused.
+- Releases follow semantic versioning. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+
+## Repository layout
+
+```
+data/
+  categories/*.yml   source of truth, one file per category
+  reserved.yml       codes that must never be assigned
+  VERSION            current version
+dist/en/             generated files for integrators (don't edit by hand)
+scripts/build.py     validates data/ and writes dist/
+tests/               checks run on every pull request
+docs/                the explorer, served by GitHub Pages
+```
+
+## License
+
+Taxonomy data (`data/` and `dist/`) is released under [CC BY 4.0](LICENSE-DATA.md): use, share and adapt it, including commercially, with credit. Code (`scripts/`, `tests/`, `docs/`) is released under the [MIT License](LICENSE).
+
+Suggested credit: *Human Taxonomy by Humanfield (humanfield.ai), CC BY 4.0.*

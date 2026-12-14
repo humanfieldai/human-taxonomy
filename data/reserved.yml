@@ -1,0 +1,4 @@
+# Codes that must never be assigned. Codes are never renumbered or reused:
+# if a code is ever retired, it moves here so its meaning is not given to anything else.
+policy: Codes are never renumbered or reused. A reserved code is never assigned a different meaning.
+reserved: []

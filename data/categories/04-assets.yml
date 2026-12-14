@@ -1,0 +1,42 @@
+# Human Taxonomy · category 4: Assets
+# Source of truth. Edit here, then run: python scripts/build.py
+id: 4
+name: Assets
+description: Financial holdings, real property, physical commodities, digital capital, intangible rights,
+  and luxury store-of-value collectibles
+codes:
+- code: 4A
+  name: Finance & Equities
+  definition: Publicly traded stocks, government bonds, monetary instruments, mutual funds, annuities,
+    and capital market debt/equity securities.
+  seeds: [debenture, portfolio, equity, bond, currency, annuity, liquidity, dividend, capital, securities]
+- code: 4B
+  name: Real Estate & Property
+  definition: Land parcels, residential holdings, commercial real estate, industrial developments, REITs,
+    and physical real property rights.
+  seeds: [property, acreage, freehold, premises, landlord, commercial property, residential, estate, parcel,
+    land holdings]
+- code: 4C
+  name: Commodities & Physical Assets
+  definition: Physical raw commodities, precious metals, natural resources, equipment reserves, and tangible
+    store-of-value material assets.
+  seeds: [precious metals, gold bullion, raw commodities, crude oil reserves, timberland holdings, industrial
+      metals, natural resources, grain futures, equipment fleet, tangible assets]
+- code: 4D
+  name: Alternative & Digital Holdings
+  definition: Financial holdings in alternative and digital assets, such as crypto funds, private equity
+    and venture stakes, viewed as investments.
+  seeds: [cryptocurrency, crypto fund, private equity, venture capital stake, hedge fund unit, crypto
+      portfolio, digital wallet asset, liquidity pool, alternative asset, staking yield]
+- code: 4E
+  name: Intellectual & Intangible Property
+  definition: Commercial patent rights, trademarks, proprietary brand equity, licensing rights, trade
+    secrets, and intangible corporate valuations.
+  seeds: [patent rights, trademark portfolio, intellectual property, licensing rights, brand equity, trade
+      secrets, copyright holdings, royalty stream, goodwill valuation, intangible asset]
+- code: 4F
+  name: Luxury & Collectible Assets
+  definition: High-value tangible collectibles, fine art, rare vintage wines, luxury timepieces, classic
+    collector automobiles, jewelry, and alternative luxury store-of-value holdings.
+  seeds: [fine art collection, vintage wine cellar, luxury timepiece, classic collector car, rare jewelry,
+    blue chip art, haute horlogerie, investment spirits, rare coins, collectible valuation]

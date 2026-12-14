@@ -1,0 +1,60 @@
+# Human Taxonomy · category 13: Technology
+# Source of truth. Edit here, then run: python scripts/build.py
+id: 13
+name: Technology
+description: Software engineering, digital systems, computing hardware, networks, artificial intelligence,
+  digital assets, hobbyist electronics, and automated workflows
+codes:
+- code: 13A
+  name: Software, Code & Frameworks
+  definition: Executable software instructions, source code, programmatic algorithms, codebases, and computational
+    logic frameworks.
+  seeds: [compiler, algorithm, script, codebase, program, engine, framework, syntax, api, library]
+- code: 13B
+  name: Consumer Electronics & Personal Computing
+  definition: Physical consumer electronics, personal computing devices, hardware specs, peripherals,
+    operating systems, and consumer gadget tech.
+  seeds: [consumer electronics, operating system, personal computer, smartphone hardware, tablet device,
+    wearable tech, display hardware, computing specs, gadget tech, hardware component]
+- code: 13C
+  name: Artificial Intelligence & Autonomous Systems
+  definition: Machine learning models, artificial intelligence architectures, autonomous agents, neural
+    networks, and robotic intelligence.
+  seeds: [machine learning, neural network, ai model, autonomous agent, deep learning, large language
+      model, computer vision, synthetic intelligence, ai pipeline, inference engine]
+- code: 13D
+  name: Infrastructure, Cloud & Cybersecurity
+  definition: Cloud computing infrastructure, network architecture, database systems, cybersecurity protocols,
+    and server administration.
+  seeds: [cloud server, cybersecurity, database engine, network protocol, devops, containerization, encryption,
+    firewall, distributed system, backend infrastructure]
+- code: 13E
+  name: Hardware, Microelectronics & Robotics
+  definition: Physical circuit architecture, microprocessors, embedded systems, custom silicon, sensor
+    hardware, autonomous robotics, automated drones, and robotic mechanics.
+  seeds: [microprocessor, circuit board, semiconductor, embedded system, robotics, autonomous robot, automated
+      drone, humanoid robot, silicon chip, microcontroller]
+- code: 13F
+  name: Web, Mobile & Platform Engineering
+  definition: Frontend and backend web architectures, mobile application frameworks, API integrations,
+    and developer ecosystem platforms.
+  seeds: [web app, mobile framework, frontend, backend, rest api, fullstack, microservice, ui framework,
+    web engine, developer platform]
+- code: 13G
+  name: Digital Assets
+  definition: 'Blockchain-based digital assets and their technical building blocks: tokens, wallets, ledgers
+    and smart contracts.'
+  seeds: [blockchain, nft, domain name, wallet, ledger, token, address, smart contract, crypto asset,
+    minting]
+- code: 13H
+  name: Hobbyist Technology
+  definition: DIY electronics tinkering, custom PC building, hardware modding, circuit tinkering, and
+    maker tech projects.
+  seeds: [hardware modding, electronics tinkering, diy computing, maker hardware, circuit building, raspberry
+      pi, custom pc, retro tinkering, hardware project, tech hobbyist]
+- code: 13I
+  name: Systemic Workflows & Digital Operations
+  definition: Automated system routines, data pipelines, operational triggers, webhooks, and digital workflow
+    execution steps.
+  seeds: [automation, pipeline, trigger, workflow, integration, webhook, scheduled task, endpoint, cron
+      job, job batch]

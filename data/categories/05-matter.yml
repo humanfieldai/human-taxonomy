@@ -1,0 +1,41 @@
+# Human Taxonomy · category 5: Matter
+# Source of truth. Edit here, then run: python scripts/build.py
+id: 5
+name: Matter
+description: Physical substances, elemental compounds, and engineered materials
+codes:
+- code: 5A
+  name: Raw Earth Materials & Ores
+  definition: Unrefined geological minerals, mined ores, rocks, sediment, and raw terrestrial compounds
+    extracted from the earth.
+  seeds: [granite, limestone, mineral, sediment, quartz, ore, clay, gravel, basalt, shale]
+- code: 5B
+  name: Organic Substances & Biomass
+  definition: Biological materials derived from living organisms, raw plant fibers, animal products, and
+    organic timber prior to manufacturing.
+  seeds: [timber, cellulose, biomass, wool, cotton, hemp, foliage, leather, rubber, bamboo]
+- code: 5C
+  name: Base Chemical Elements & Compounds
+  definition: Pure elemental chemistry, molecular compounds, chemical agents, acids, bases, and reactive
+    chemical substances.
+  seeds: [isotope, molecule, acid, polymer, catalyst, solvent, compound, hydroxide, oxide, alkali]
+- code: 5D
+  name: High-Performance & Engineered Materials
+  definition: Synthesized alloys, composite materials, technical ceramics, nanomaterials, and advanced
+    manufactured physical elements.
+  seeds: [graphene, composite, alloy, fiberglass, titanium, ceramic, aerogel, kevlar, thermoplastic, nanomaterial]
+- code: 5E
+  name: Non-Solid States & Atmospheric Phenomena
+  definition: Fluids, gaseous substances, plasma states, weather vapors, fog emissions, atmospheric gases,
+    and non-rigid physical states.
+  seeds: [plasma, gaseous state, fluid, liquid, gas, steam, humidity, fog, mist, vapor]
+- code: 5F
+  name: Micro-Mass, Cellular & Quantum Particles
+  definition: Powders, microscopic biological spores, aerosols, airborne dust, subatomic scale particles,
+    photons, and quantum matter.
+  seeds: [powder, spore, dust, particle, aerosol, photon, electron, quark, subatomic scale, boson]
+- code: 5G
+  name: Foods, Dishes & Ingredients
+  definition: 'Food and drink as things: dishes, ingredients and beverages, as distinct from cooking (11D)
+    and food brands (2I).'
+  seeds: [ice cream, sourdough, ramen, tomato, olive oil, cheese, espresso, chocolate, sushi, spice]

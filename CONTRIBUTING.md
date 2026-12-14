@@ -1,0 +1,41 @@
+# Contributing to Human Taxonomy
+
+Thanks for helping. There are two ways to contribute.
+
+## Suggest a change
+
+Open an issue with one of the templates:
+
+- **Propose a new code** for something the taxonomy can't classify today.
+- **Fix a seed or definition** that is wrong, misplaced or unclear.
+
+Real examples help most: the queries, content or product data that you couldn't code well.
+
+## Change the data
+
+1. Edit the category file in `data/categories/`. **Never edit `dist/` by hand.**
+2. Run the build:
+
+   ```bash
+   pip install -r requirements.txt
+   python scripts/build.py
+   pytest
+   ```
+
+3. Commit both your `data/` change and the regenerated `dist/` files, and open a pull request.
+
+The same checks run automatically on every pull request.
+
+## Rules the build enforces
+
+- **Codes are permanent.** Never remove, renumber or repurpose a published code. To retire one, add it to `data/reserved.yml` and keep its entry.
+- A code's number matches its category: `11X` lives in category 11.
+- New codes take the next free letter in their category.
+- Every code has a name, a definition and exactly **ten** seeds.
+- Seeds are lowercase and unique across the whole taxonomy.
+
+## Guidelines
+
+- **Code the role the thing plays.** A company is a Brand, a person is a Persona, an activity is a Pursuit, a creative work is Media.
+- **Definitions say what is in, and when helpful, what is out.** For example: "as distinct from pet care (11S)".
+- **Seeds mix instances and concepts:** a few well-known examples (tokyo) and a few general terms (destination). Prefer widely recognized terms, and examples from outside the US and Europe are welcome.

@@ -1,0 +1,53 @@
+# Human Taxonomy · category 8: Theory
+# Source of truth. Edit here, then run: python scripts/build.py
+id: 8
+name: Theory
+description: Purely non-institutional abstract constructs, philosophies, felt states, legal doctrines,
+  notation codes, vernacular slang, and critical frameworks
+codes:
+- code: 8A
+  name: Philosophies & Ideologies
+  definition: Systemized philosophical models, ethical frameworks, political ideologies, and formal systems
+    of thought.
+  seeds: [existentialism, philosophy, ethics, ideology, marxism, stoicism, nihilism, dogma, theology,
+    humanism]
+- code: 8B
+  name: Legal & Law
+  definition: Jurisprudence principles, constitutional doctrines, legal rights theories, and abstract
+    statutory frameworks.
+  seeds: [constitutional, doctrine, jurisprudence, sovereign, statutory, justice, rights principle, legality,
+    charter, enforcement]
+- code: 8C
+  name: Taxonomy & Classification
+  definition: Formal categorizing schemes, data ontologies, indexing grids, structural taxonomies, and
+    hierarchical sorting theories.
+  seeds: [taxonomy, nomenclature, classification, schema, hierarchy, typology, controlled vocabulary,
+    sorting, cataloging, ontology]
+- code: 8D
+  name: Somatic, Emotional & Felt States
+  definition: Abstract emotional states, somatic body feelings, visceral internal sensations, and felt
+    psychological conditions.
+  seeds: [somatic, emotion, grief, euphoria, anxiety, sensation, comfort, feeling, melancholy, ache]
+- code: 8E
+  name: Notation & Symbolic Codes
+  definition: Human-created symbolic alphabets, musical scores, numeric ciphers, cryptographic shorthand,
+    and structured notation systems.
+  seeds: [notation, alphabet, symbolic, sheet music, numeral, cipher, phonetic, scripture, hieroglyph,
+    braille]
+- code: 8F
+  name: Aesthetics & Critical Theory
+  definition: Theoretical models for analyzing visual art, literary meaning, cultural signs, post-structural
+    philosophy, and human interpretation of beauty.
+  seeds: [semiotics, hermeneutics, critical theory, philosophical aesthetics, structuralism, post-structuralism,
+    deconstruction, phenomenology, postmodernism, cultural signs]
+- code: 8G
+  name: Vernacular, Slang & Idioms
+  definition: Living spoken vernacular, internet slang, colloquialisms, idioms, meme catchphrases, regional
+    dialects, and informal linguistic jargon.
+  seeds: [internet slang, vernacular, colloquialism, idiom, catchphrase, slang term, regional dialect,
+    informal jargon, meme phrase, neologism]
+- code: 8H
+  name: Languages & Dialects
+  definition: Natural languages, dialects and sign languages as subjects, as distinct from learning them
+    (11K).
+  seeds: [english, mandarin, spanish, arabic, swahili, latin, sign language, creole, dialect, mother tongue]

@@ -1,0 +1,21 @@
+name: Fix a seed or definition
+description: Report a wrong, misplaced or duplicated seed term, or an unclear definition
+labels: [fix]
+body:
+  - type: input
+    id: code
+    attributes:
+      label: Code
+      description: For example, 7C
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix

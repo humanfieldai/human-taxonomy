@@ -1,0 +1,38 @@
+# Human Taxonomy · category 1: Place
+# Source of truth. Edit here, then run: python scripts/build.py
+id: 1
+name: Place
+description: Spatial containers, physical environments, natural landscapes, and astronomical locations
+codes:
+- code: 1A
+  name: Cities, Towns & Destinations
+  definition: Named human settlements, municipalities, resort regions, and tourist destinations defined
+    by geographic boundaries.
+  seeds: [tokyo, paris, marrakech, kyoto, dubai, singapore, metropolis, tourism, destination, hotel]
+- code: 1B
+  name: Natural Landscapes & Landmarks
+  definition: Unbuilt, naturally occurring physical terrain, geological formations, bodies of water, and
+    wilderness zones.
+  seeds: [grand canyon, niagara falls, mount everest, sahara desert, amazon rainforest, fjord, glacier,
+    coastline, valley, wilderness]
+- code: 1C
+  name: Architecture & Interiors
+  definition: Enclosed, human-built structures, specific room types, residential dwellings, and indoor
+    spatial layouts.
+  seeds: [kitchen, apartment, cottage, studio, office, bedroom, warehouse, skyscraper, corridor, lounge]
+- code: 1D
+  name: Borders & Territories
+  definition: Politically or legally defined land areas, national boundaries, sovereign territories, and
+    administrative zones.
+  seeds: [usa, france, japan, canada, mexico, border, frontier, sovereignty, citizenship, continent]
+- code: 1E
+  name: Cosmos & Astronomy
+  definition: Locations and spatial structures outside Earth's atmosphere, including celestial bodies,
+    orbital zones, and deep space environments.
+  seeds: [mars, jupiter, saturn, pluto, andromeda, galaxy, nebula, orbit, cosmos, supernova]
+- code: 1F
+  name: Cultural & Civic Venues
+  definition: Public, community, or civic spaces designed for public gathering, education, art display,
+    or civic administration.
+  seeds: [louvre, smithsonian, moma, sydney opera house, british museum, museum hall, art gallery, concert
+      hall, heritage site, exhibition space]

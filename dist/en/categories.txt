@@ -1,0 +1,13 @@
+1	Place
+2	Brand
+3	Media
+4	Assets
+5	Matter
+6	Nature
+7	Era
+8	Theory
+9	Persona
+10	Event
+11	Pursuit
+12	Field
+13	Technology

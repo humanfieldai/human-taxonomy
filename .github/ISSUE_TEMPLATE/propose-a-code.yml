@@ -1,0 +1,38 @@
+name: Propose a new code
+description: Suggest a subcategory the taxonomy is missing
+labels: [new-code]
+body:
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: Which category does it belong to? (for example, 11 Pursuit)
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Proposed name
+    validations:
+      required: true
+  - type: textarea
+    id: definition
+    attributes:
+      label: Definition
+      description: One sentence on what belongs in the code, and what does not.
+    validations:
+      required: true
+  - type: textarea
+    id: seeds
+    attributes:
+      label: Ten seed terms
+      description: Lowercase, comma-separated, not already used by another code.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it needed?
+      description: What real queries or content can't be coded today? Which existing codes did you consider?
+    validations:
+      required: true
