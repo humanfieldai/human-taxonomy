@@ -52,7 +52,6 @@
 8A	Theory > Philosophies & Ideologies
 8B	Theory > Legal & Law
 8C	Theory > Taxonomy & Classification
-8D	Theory > Somatic, Emotional & Felt States
 8E	Theory > Notation & Symbolic Codes
 8F	Theory > Aesthetics & Critical Theory
 8G	Theory > Vernacular, Slang & Idioms
@@ -134,3 +133,12 @@
 13G	Technology > Digital Assets
 13H	Technology > Hobbyist Technology
 13I	Technology > Systemic Workflows & Digital Operations
+14A	Feeling > Joy & Delight
+14B	Feeling > Love & Connection
+14C	Feeling > Awe & Wonder
+14D	Feeling > Nostalgia & Longing
+14E	Feeling > Sadness & Grief
+14F	Feeling > Fear, Anxiety & Suspense
+14G	Feeling > Anger & Frustration
+14H	Feeling > Calm & Comfort
+14I	Feeling > Bodily & Somatic Sensation

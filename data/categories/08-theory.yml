@@ -2,7 +2,7 @@
 # Source of truth. Edit here, then run: python scripts/build.py
 id: 8
 name: Theory
-description: Purely non-institutional abstract constructs, philosophies, felt states, legal doctrines,
+description: Purely non-institutional abstract constructs, philosophies, legal doctrines,
   notation codes, vernacular slang, and critical frameworks
 codes:
 - code: 8A
@@ -23,11 +23,6 @@ codes:
     hierarchical sorting theories.
   seeds: [taxonomy, nomenclature, classification, schema, hierarchy, typology, controlled vocabulary,
     sorting, cataloging, ontology]
-- code: 8D
-  name: Somatic, Emotional & Felt States
-  definition: Abstract emotional states, somatic body feelings, visceral internal sensations, and felt
-    psychological conditions.
-  seeds: [somatic, emotion, grief, euphoria, anxiety, sensation, comfort, feeling, melancholy, ache]
 - code: 8E
   name: Notation & Symbolic Codes
   definition: Human-created symbolic alphabets, musical scores, numeric ciphers, cryptographic shorthand,

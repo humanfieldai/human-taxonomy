@@ -32,3 +32,9 @@ def test_codes_match_their_category():
     for cat in data["categories"]:
         for code in cat["codes"]:
             assert code["code"].startswith(str(cat["id"])), code["code"]
+
+
+def test_removing_a_published_code_needs_a_reserved_entry():
+    import pytest
+    with pytest.raises(build.ValidationError):
+        build.check_stability({"1A": "x"}, [])

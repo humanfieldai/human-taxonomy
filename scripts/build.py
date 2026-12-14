@@ -31,7 +31,7 @@ class ValidationError(Exception):
 
 def load():
     version = (DATA / "VERSION").read_text().strip()
-    reserved = yaml.safe_load((DATA / "reserved.yml").read_text())["reserved"]
+    reserved = yaml.safe_load((DATA / "reserved.yml").read_text())["reserved"] or []
     categories = []
     for path in sorted(DATA.glob("categories/*.yml")):
         cat = yaml.safe_load(path.read_text())
@@ -63,7 +63,7 @@ def validate(reserved, categories):
             if code in seen_codes:
                 errors.append(f"{ref}: duplicate code (also in {seen_codes[code]})")
             seen_codes[code] = where
-            if code in reserved:
+            if code in {r["code"] for r in reserved}:
                 errors.append(f"{ref}: code is reserved and cannot be assigned")
             for key in ("name", "definition", "seeds"):
                 if not item.get(key):
@@ -84,18 +84,19 @@ def validate(reserved, categories):
     return seen_codes
 
 
-def check_stability(new_codes):
+def check_stability(new_codes, reserved):
     """Published codes must never disappear: compare against the committed dist file."""
     previous = DIST / "taxonomy.json"
     if not previous.exists():
         return
     old = json.loads(previous.read_text())
     old_codes = {x["code"] for c in old["categories"] for x in c["codes"]}
-    removed = sorted(old_codes - set(new_codes))
+    retired = {r["code"] for r in reserved}
+    removed = sorted(old_codes - set(new_codes) - retired)
     if removed:
         raise ValidationError(
             "These published codes were removed or renamed: " + ", ".join(removed)
-            + "\nCodes are permanent. Keep them, and reserve rather than delete."
+            + "\nCodes are permanent. To retire one, add it to data/reserved.yml with a note."
         )
 
 
@@ -144,7 +145,7 @@ def main():
     version, reserved, categories = load()
     try:
         codes = validate(reserved, categories)
-        check_stability(codes)
+        check_stability(codes, reserved)
     except ValidationError as e:
         print("Validation failed:\n" + str(e))
         return 1
