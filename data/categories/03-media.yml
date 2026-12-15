@@ -2,7 +2,7 @@
 # Source of truth. Edit here, then run: python scripts/build.py
 id: 3
 name: Media
-description: Creative IP, entertainment franchises, literary works, digital broadcasts, folklore, and
+description: Creative IP, entertainment franchises, literary works, folklore, and
   catalog rights
 codes:
 - code: 3A
@@ -35,12 +35,6 @@ codes:
     IP, and cross-platform interactive character franchises.
   seeds: [minecraft, fortnite, the legend of zelda, call of duty, pokemon, game franchise, gaming universe,
     video game ip, game series, gaming brand]
-- code: 3F
-  name: Digital & Emerging Media
-  definition: Internet-native media properties, podcasts, audio shows, YouTube channels, web series, streaming
-    shows, and digital broadcast IP.
-  seeds: [the joe rogan experience, mrbeast, serial, hot ones, the daily, podcast show, youtube channel,
-    web series, streaming channel, digital broadcast]
 - code: 3G
   name: Folklore, Myths & Urban Legends
   definition: Traditional folklore, urban legends, mythologies, creepypastas, folk tales, internet lore,

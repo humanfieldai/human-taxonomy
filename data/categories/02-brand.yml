@@ -68,8 +68,8 @@ codes:
 - code: 2K
   name: Technology, Electronics & Digital Platforms
   definition: Commercial consumer electronics marques, computing hardware manufacturers, semiconductor
-    firms, consumer social networks, web platforms, and digital tech enterprises as corporate brand entities.
-  seeds: [apple, samsung, google, meta, microsoft, tech brand, electronics company, social platform, web
+    firms, web platforms, and digital tech enterprises as corporate brand entities.
+  seeds: [apple, samsung, google, meta, microsoft, tech brand, electronics company, software company, web
       platform, device maker]
 - code: 2L
   name: Experiential & Entertainment Brands
