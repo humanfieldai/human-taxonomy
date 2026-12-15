@@ -38,6 +38,7 @@ curl -O https://raw.githubusercontent.com/humanfieldai/human-taxonomy/main/dist/
 | 1 | Place | 6 | Cities, landscapes, architecture, territories, cosmos, civic venues |
 | 2 | Brand | 15 | Companies and brands, by industry |
 | 3 | Media | 6 | Books, film and TV, music, visual art, games, folklore |
+| 15 | Social | 6 | Platforms, creators, content creation, shows and podcasts, online communities, memes |
 | 4 | Assets | 6 | Financial, property, commodity, digital, intangible and collectible holdings |
 | 5 | Matter | 7 | Raw, organic, chemical, engineered, non-solid and particle matter, and food |
 | 6 | Nature | 3 | Animals, plants, fungi and microorganisms as living things |
@@ -49,7 +50,6 @@ curl -O https://raw.githubusercontent.com/humanfieldai/human-taxonomy/main/dist/
 | 12 | Field | 12 | Academic disciplines and economic concepts |
 | 13 | Technology | 9 | Software, devices, AI, infrastructure, hardware, platforms, digital assets |
 | 14 | Feeling | 9 | Joy, love, awe, nostalgia, sadness, fear, anger, calm, bodily sensation |
-| 15 | Social Media | 6 | Platforms, creators, content creation, shows and podcasts, online communities, memes |
 
 ## The shape of a code
 
@@ -121,13 +121,15 @@ Some subjects appear in more than one category. Sports, for example, has a brand
 
 **Feelings are a facet, not a topic.** A Feeling code (14) is meant to sit beside other codes: fishing, ice cream and Bach remembered from childhood is 11X + 11D + 3C + 14D. Use one when the feeling is part of what the person means.
 
-**Social media gets its own category.** Platforms, creators, internet shows, content creation, online communities and memes all live in 15, even though the same roles exist elsewhere. Code a YouTuber as 15B, not as a Persona, and TikTok-the-app as 15A (TikTok-the-company is 2K).
+**Social gets its own category.** Social platforms, creators, internet shows, content creation, online communities and memes all live in 15 Social, even though the same roles exist elsewhere. Code a YouTuber as 15B, not as a Persona, and TikTok-the-app as 15A (TikTok-the-company is 2K).
 
 ## Responsible use
 
 Category 14 classifies feelings that people express or ask about. Use it to understand what someone means, not to profile them. Don't use it to infer a person's emotional state from biometric or behavioral data without their consent, or to target people at emotionally vulnerable moments.
 
 ## Stability
+
+- Category 15 Social is listed right after 3 Media. It keeps the number 15 so that no existing code had to be renumbered.
 
 - **Codes are permanent.** A published code is never renumbered, removed or given a different meaning. The build fails if one disappears.
 - Retired codes move to [`data/reserved.yml`](data/reserved.yml) so their meaning is never reused.

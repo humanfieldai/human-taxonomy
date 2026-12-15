@@ -6,8 +6,11 @@ and a **patch** fixes seeds and definitions.
 
 ## 1.0.0-rc.3 (2026-12-14)
 
+### Changed (same release)
+- Category 15 is named **Social** and is listed after 3 Media in taxonomy.json and the explorers. Its codes keep the 15 prefix.
+
 ### Added
-- Category **15 Social Media**: 15A Social Platforms & Networks · 15B Creators & Influencers · 15C Content Creation · 15D Shows, Channels & Podcasts · 15E Online Communities & Social Use · 15F Memes, Trends & Virality
+- Category **15 Social**: 15A Social Platforms & Networks · 15B Creators & Influencers · 15C Content Creation · 15D Shows, Channels & Podcasts · 15E Online Communities & Social Use · 15F Memes, Trends & Virality
 - New codes for online communities (15E) and memes (15F)
 
 ### Retired

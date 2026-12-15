@@ -1,7 +1,9 @@
-# Human Taxonomy · category 15: Social Media
+# Human Taxonomy · category 15: Social
+# Listed after 3 Media (display_after). Its codes keep the 15 prefix permanently.
 # Source of truth. Edit here, then run: python scripts/build.py
 id: 15
-name: Social Media
+name: Social
+display_after: 3
 description: Social platforms and internet-native culture. The networks people use, the creators they
   follow, the shows and channels they watch, the content they make, the communities they join and the memes
   they share.
