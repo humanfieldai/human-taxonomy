@@ -1,20 +1,20 @@
-# Human Taxonomy · category 6: Nature
+# Human Taxonomy · category 7: Nature
 # Source of truth. Edit here, then run: python scripts/build.py
-id: 6
+id: 7
 name: Nature
 description: 'Living organisms as subjects: animals, plants and fungi, in the wild or in human care.'
 codes:
-- code: 6A
+- code: 7A
   name: Animals & Wildlife
   definition: 'Animals as living beings: species, wildlife and animal behavior, as distinct from pet care
-    (11S).'
+    (12S).'
   seeds: [wolf, octopus, hummingbird, elephant, honeybee, coral, salmon, migration, predator, species]
-- code: 6B
+- code: 7B
   name: Plants & Trees
   definition: 'Plants as living organisms: trees, flowers and plant species, as distinct from gardening
-    (11H) and plant material (5B).'
+    (12H) and plant material (6B).'
   seeds: [oak, redwood, orchid, fern, cactus, sunflower, moss, wildflower, seedling, canopy]
-- code: 6C
+- code: 7C
   name: Fungi & Microorganisms
   definition: Fungi, yeasts, molds and microbes as living organisms.
   seeds: [mushroom, mycelium, lichen, yeast, mold, truffle, chanterelle, bacteria, microbe, spore print]

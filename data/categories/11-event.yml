@@ -1,45 +1,45 @@
-# Human Taxonomy · category 10: Event
+# Human Taxonomy · category 11: Event
 # Source of truth. Edit here, then run: python scripts/build.py
-id: 10
+id: 11
 name: Event
 description: Scheduled shows, social gatherings, operations, natural hazards, human public safety disasters,
   and historical geopolitical conflicts
 codes:
-- code: 10A
+- code: 11A
   name: Scheduled Experiences & Shows
   definition: Ticketed, planned cultural performances, live theater shows, concerts, exhibitions, and
     spectacle events.
   seeds: [recital, broadway, concert, spectacle, theater, performance, exhibition, carnival, opera, gig]
-- code: 10B
+- code: 11B
   name: Gatherings & Celebrations
   definition: Social celebrations, personal milestones, weddings, ceremonial rites, parties, and community
     gatherings.
   seeds: [wedding, celebration, birthday, ritual, ceremony, gala, banquet, reunion, party, festival]
-- code: 10C
+- code: 11C
   name: Operations & Mobilizations
   definition: Large-scale organizational deployments, emergency mobilizations, volunteer campaigns, and
     coordinated missions.
   seeds: [mobilization, operation, volunteer, logistics, deployment, initiative, campaign, evacuation,
     mission, task force]
-- code: 10D
+- code: 11D
   name: Sporting Events & Competitions
   definition: Named sporting events, tournaments, championships, races and competitive matches as scheduled
     events.
   seeds: [super bowl, world cup, olympic games, wimbledon, tour de france, boston marathon, championship
       game, grand prix, playoff series, derby]
-- code: 10E
+- code: 11E
   name: Natural & Geological Events
   definition: Acute geological or meteorological natural hazards, sudden earthquakes, storms, volcanic
     eruptions, and natural disasters.
   seeds: [thunderstorm, earthquake, disaster, avalanche, eruption, tremor, cyclone, blizzard, wildfire,
     deluge]
-- code: 10F
+- code: 11F
   name: Human-Caused Disasters & Pandemics
   definition: Industrial accidents, environmental chemical spills, viral pandemics, and man-made public
     safety crises.
   seeds: [industrial disaster, chemical spill, viral pandemic, nuclear fallout, oil spill, health crisis,
     environmental disaster, disease outbreak, toxic emergency, global pandemic]
-- code: 10G
+- code: 11G
   name: Geopolitical Conflicts, Wars & Revolutions
   definition: Named international wars, historic military conflicts, political revolutions, civil unrest
     incidents, treaties, and socio-political historical crises.

@@ -1,41 +1,41 @@
-# Human Taxonomy · category 3: Media
+# Human Taxonomy · category 4: Media
 # Source of truth. Edit here, then run: python scripts/build.py
-id: 3
+id: 4
 name: Media
 description: Creative IP, entertainment franchises, literary works, folklore, and
   catalog rights
 codes:
-- code: 3A
+- code: 4A
   name: Literary & Published Works
   definition: Written literary properties, published books, periodicals, print journalism, comic books,
     graphic novels, and text-based intellectual works.
   seeds: [harry potter, the new york times, marvel comics, penguin books, time magazine, bestselling novel,
     published book, literary fiction, print magazine, biography]
-- code: 3B
+- code: 4B
   name: Film & Television
   definition: Narrative motion picture properties, broadcast television shows, streaming series, cinematic
     narrative universes, animated franchises, and transmedia screen properties.
   seeds: [star wars, marvel cinematic universe, game of thrones, the office, breaking bad, movie franchise,
     television series, streaming series, tv show, media franchise]
-- code: 3C
+- code: 4C
   name: Music
   definition: Recorded audio catalogs, song rights libraries, master recordings, musical releases, and
     commercially owned audio IP.
   seeds: [thriller, abbey road, billboard hot 100, grammy award, atlantic records, song catalog, master
       recording, album release, music catalog, soundtrack catalog]
-- code: 3D
+- code: 4D
   name: Visual Art & Photography
   definition: Paintings, sculptures, photographs, prints and other visual artworks as creative works and
     collections.
   seeds: [mona lisa, starry night, the scream, guernica, water lilies, pop art print, photo series, sculpture,
     mural, art collection]
-- code: 3E
+- code: 4E
   name: Video Games & Interactive
   definition: Interactive entertainment properties, video game series, game universes, playable digital
     IP, and cross-platform interactive character franchises.
   seeds: [minecraft, fortnite, the legend of zelda, call of duty, pokemon, game franchise, gaming universe,
     video game ip, game series, gaming brand]
-- code: 3G
+- code: 4G
   name: Folklore, Myths & Urban Legends
   definition: Traditional folklore, urban legends, mythologies, creepypastas, folk tales, internet lore,
     and un-published narrative legends as cultural story properties.

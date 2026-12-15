@@ -6,7 +6,7 @@ body:
     id: code
     attributes:
       label: Code
-      description: For example, 7C
+      description: For example, 8C
     validations:
       required: true
   - type: textarea

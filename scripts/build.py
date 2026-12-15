@@ -37,9 +37,7 @@ def load():
         cat = yaml.safe_load(path.read_text())
         cat["_file"] = path.name
         categories.append(cat)
-    # Display order: by id, unless a category sets display_after to sit after another one.
-    # Codes never change because of this; it only affects the order of the published files.
-    categories.sort(key=lambda c: c.get("display_after", c["id"]) + (0.5 if "display_after" in c else 0))
+    categories.sort(key=lambda c: c["id"])
     return version, reserved, categories
 
 
@@ -93,6 +91,11 @@ def check_stability(new_codes, reserved):
         return
     old = json.loads(previous.read_text())
     old_codes = {x["code"] for c in old["categories"] for x in c["codes"]}
+    # A pre-1.0 migration may map the previous version's codes to new ones.
+    for path in sorted((DATA / "migrations").glob("*.yml")):
+        mig = yaml.safe_load(path.read_text())
+        if mig.get("from") == old.get("version"):
+            old_codes = {mig["codes"].get(c, c) for c in old_codes}
     retired = {r["code"] for r in reserved}
     removed = sorted(old_codes - set(new_codes) - retired)
     if removed:

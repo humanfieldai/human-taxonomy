@@ -36,35 +36,35 @@ curl -O https://raw.githubusercontent.com/humanfieldai/human-taxonomy/main/dist/
 | # | Category | Codes | What it covers |
 |---|---|---|---|
 | 1 | Place | 6 | Cities, landscapes, architecture, territories, cosmos, civic venues |
-| 2 | Brand | 15 | Companies and brands, by industry |
-| 3 | Media | 6 | Books, film and TV, music, visual art, games, folklore |
-| 15 | Social | 6 | Platforms, creators, content creation, shows and podcasts, online communities, memes |
-| 4 | Assets | 6 | Financial, property, commodity, digital, intangible and collectible holdings |
-| 5 | Matter | 7 | Raw, organic, chemical, engineered, non-solid and particle matter, and food |
-| 6 | Nature | 3 | Animals, plants, fungi and microorganisms as living things |
-| 7 | Era | 7 | Design movements, historical periods, deep time, subcultures, life-stage memories |
-| 8 | Theory | 7 | Philosophies, law, classification, notation, critical theory, slang, languages |
-| 9 | Persona | 17 | Occupations, archetypes and kinds of public figure |
-| 10 | Event | 7 | Shows, gatherings, sport, operations, natural and human-caused events, conflicts |
-| 11 | Pursuit | 30 | Hobbies, practices and lifestyle habits |
-| 12 | Field | 12 | Academic disciplines and economic concepts |
-| 13 | Technology | 9 | Software, devices, AI, infrastructure, hardware, platforms, digital assets |
-| 14 | Feeling | 9 | Joy, love, awe, nostalgia, sadness, fear, anger, calm, bodily sensation |
+| 2 | Social | 6 | Platforms, creators, content creation, shows and podcasts, online communities, memes |
+| 3 | Brand | 15 | Companies and brands, by industry |
+| 4 | Media | 6 | Books, film and TV, music, visual art, games, folklore |
+| 5 | Assets | 6 | Financial, property, commodity, digital, intangible and collectible holdings |
+| 6 | Matter | 7 | Raw, organic, chemical, engineered, non-solid and particle matter, and food |
+| 7 | Nature | 3 | Animals, plants, fungi and microorganisms as living things |
+| 8 | Era | 7 | Design movements, historical periods, deep time, subcultures, life-stage memories |
+| 9 | Theory | 7 | Philosophies, law, classification, notation, critical theory, slang, languages |
+| 10 | Persona | 17 | Occupations, archetypes and kinds of public figure |
+| 11 | Event | 7 | Shows, gatherings, sport, operations, natural and human-caused events, conflicts |
+| 12 | Pursuit | 30 | Hobbies, practices and lifestyle habits |
+| 13 | Field | 12 | Academic disciplines and economic concepts |
+| 14 | Technology | 9 | Software, devices, AI, infrastructure, hardware, platforms, digital assets |
+| 15 | Feeling | 9 | Joy, love, awe, nostalgia, sadness, fear, anger, calm, bodily sensation |
 
 ## The shape of a code
 
 ```json
 {
-  "code": "14D",
+  "code": "15D",
   "name": "Nostalgia & Longing",
-  "definition": "Bittersweet feelings directed at the past or at something absent, such as nostalgia, homesickness and yearning. The periods and memories themselves are in 7F.",
+  "definition": "Bittersweet feelings directed at the past or at something absent, such as nostalgia, homesickness and yearning. The periods and memories themselves are in 8F.",
   "seeds": ["nostalgia", "longing", "wistfulness", "homesickness", "saudade", "bittersweet", "sentimentality", "missing someone", "yearning", "poignancy"]
 }
 ```
 
 | Field | Meaning |
 |---|---|
-| `code` | Permanent identifier, such as `11D` |
+| `code` | Permanent identifier, such as `12D` |
 | `name` | Human-readable label |
 | `definition` | What belongs in the code, and often what doesn't |
 | `seeds` | Ten example terms. Examples, not an exhaustive list. |
@@ -80,7 +80,7 @@ const byCode = Object.fromEntries(
   tax.categories.flatMap(c => c.codes.map(x => [x.code, x]))
 );
 
-byCode["11D"].name; // "Culinary & Beverage"
+byCode["12D"].name; // "Culinary & Beverage"
 ```
 
 **Python**
@@ -91,7 +91,7 @@ import json
 tax = json.load(open("taxonomy.json"))
 by_code = {x["code"]: x for c in tax["categories"] for x in c["codes"]}
 
-by_code["11D"]["name"]  # "Culinary & Beverage"
+by_code["12D"]["name"]  # "Culinary & Beverage"
 ```
 
 **Classify with an LLM**
@@ -111,17 +111,17 @@ Query: "slow fermentation in cold cellars"
 
 ```text
 Using Human Taxonomy v1, resolve the concept "mushroom" through the
-intersection of 11D Culinary & Beverage and 6C Fungi & Microorganisms.
+intersection of 12D Culinary & Beverage and 7C Fungi & Microorganisms.
 Return 5 specific subtopics that belong to both codes at once.
 ```
 
 ## Choosing a code
 
-Some subjects appear in more than one category. Sports, for example, has a brand code (2E), a persona code (9H), an event code (10D) and a pursuit code (11A). **Code the role the thing plays:** a company is a Brand, a person is a Persona, an activity someone does is a Pursuit, a creative work is Media.
+Some subjects appear in more than one category. Sports, for example, has a brand code (3E), a persona code (10H), an event code (11D) and a pursuit code (12A). **Code the role the thing plays:** a company is a Brand, a person is a Persona, an activity someone does is a Pursuit, a creative work is Media.
 
-**Feelings are a facet, not a topic.** A Feeling code (14) is meant to sit beside other codes: fishing, ice cream and Bach remembered from childhood is 11X + 11D + 3C + 14D. Use one when the feeling is part of what the person means.
+**Feelings are a facet, not a topic.** A Feeling code (15) is meant to sit beside other codes: fishing, ice cream and Bach remembered from childhood is 12X + 12D + 4C + 15D. Use one when the feeling is part of what the person means.
 
-**Social gets its own category.** Social platforms, creators, internet shows, content creation, online communities and memes all live in 15 Social, even though the same roles exist elsewhere. Code a YouTuber as 15B, not as a Persona, and TikTok-the-app as 15A (TikTok-the-company is 2K).
+**Social gets its own category.** Social platforms, creators, internet shows, content creation, online communities and memes all live in 2 Social, even though the same roles exist elsewhere. Code a YouTuber as 2B, not as a Persona, and TikTok-the-app as 2A (TikTok-the-company is 3K).
 
 ## Responsible use
 
@@ -129,7 +129,7 @@ Category 14 classifies feelings that people express or ask about. Use it to unde
 
 ## Stability
 
-- Category 15 Social is listed right after 3 Media. It keeps the number 15 so that no existing code had to be renumbered.
+- Before 1.0, codes were renumbered once (rc.4, when Social became category 2). The full old-to-new map is in [`data/migrations/`](data/migrations/). From 1.0 on, codes never change.
 
 - **Codes are permanent.** A published code is never renumbered, removed or given a different meaning. The build fails if one disappears.
 - Retired codes move to [`data/reserved.yml`](data/reserved.yml) so their meaning is never reused.
