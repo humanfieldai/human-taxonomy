@@ -25,6 +25,12 @@
 3D	Media > Visual Art & Photography
 3E	Media > Video Games & Interactive
 3G	Media > Folklore, Myths & Urban Legends
+15A	Social > Social Platforms & Networks
+15B	Social > Creators & Influencers
+15C	Social > Content Creation
+15D	Social > Shows, Channels & Podcasts
+15E	Social > Online Communities & Social Use
+15F	Social > Memes, Trends & Virality
 4A	Assets > Finance & Equities
 4B	Assets > Real Estate & Property
 4C	Assets > Commodities & Physical Assets
@@ -139,9 +145,3 @@
 14G	Feeling > Anger & Frustration
 14H	Feeling > Calm & Comfort
 14I	Feeling > Bodily & Somatic Sensation
-15A	Social Media > Social Platforms & Networks
-15B	Social Media > Creators & Influencers
-15C	Social Media > Content Creation
-15D	Social Media > Shows, Channels & Podcasts
-15E	Social Media > Online Communities & Social Use
-15F	Social Media > Memes, Trends & Virality

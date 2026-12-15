@@ -503,6 +503,115 @@
       ]
     },
     {
+      "id": 15,
+      "name": "Social",
+      "description": "Social platforms and internet-native culture. The networks people use, the creators they follow, the shows and channels they watch, the content they make, the communities they join and the memes they share.",
+      "codes": [
+        {
+          "code": "15A",
+          "name": "Social Platforms & Networks",
+          "definition": "Social networks and apps as places people spend time, post and connect. The companies behind them, as businesses, are in 2K.",
+          "seeds": [
+            "tiktok",
+            "instagram",
+            "reddit",
+            "twitter",
+            "snapchat",
+            "threads",
+            "bluesky",
+            "linkedin",
+            "pinterest",
+            "social network"
+          ]
+        },
+        {
+          "code": "15B",
+          "name": "Creators & Influencers",
+          "definition": "Digital-native personalities, YouTubers, streamers, influencers, vloggers, podcast hosts, and social media figures as individual public personas.",
+          "seeds": [
+            "youtuber",
+            "streamer",
+            "influencer",
+            "vlogger",
+            "content creator",
+            "podcaster",
+            "digital creator",
+            "social media star",
+            "gaming creator",
+            "online personality"
+          ]
+        },
+        {
+          "code": "15C",
+          "name": "Content Creation",
+          "definition": "The practice of making and publishing digital content: filming, editing, streaming and posting. The people who do it are in 15B.",
+          "seeds": [
+            "content creation",
+            "video editing",
+            "live streaming",
+            "video creation",
+            "vlogging practice",
+            "short-form video",
+            "content filming",
+            "social video",
+            "online streaming",
+            "creator workflow"
+          ]
+        },
+        {
+          "code": "15D",
+          "name": "Shows, Channels & Podcasts",
+          "definition": "Internet-native media properties, podcasts, audio shows, YouTube channels, web series, streaming shows, and digital broadcast IP.",
+          "seeds": [
+            "the joe rogan experience",
+            "mrbeast",
+            "serial",
+            "hot ones",
+            "the daily",
+            "podcast show",
+            "youtube channel",
+            "web series",
+            "streaming channel",
+            "digital broadcast"
+          ]
+        },
+        {
+          "code": "15E",
+          "name": "Online Communities & Social Use",
+          "definition": "Taking part in social platforms and online communities: following, scrolling, sharing, commenting and belonging to groups, forums and servers.",
+          "seeds": [
+            "social media",
+            "scrolling",
+            "online community",
+            "subreddit",
+            "discord server",
+            "group chat",
+            "comment section",
+            "hashtag",
+            "following",
+            "social feed"
+          ]
+        },
+        {
+          "code": "15F",
+          "name": "Memes, Trends & Virality",
+          "definition": "Memes, meme formats and viral internet artifacts shared and remixed online, such as image macros, reaction GIFs, copypasta, challenges and trending sounds. Meme slang is in 8G.",
+          "seeds": [
+            "meme",
+            "doge",
+            "rickroll",
+            "distracted boyfriend",
+            "reaction gif",
+            "copypasta",
+            "meme template",
+            "viral video",
+            "viral challenge",
+            "trending audio"
+          ]
+        }
+      ]
+    },
+    {
       "id": 4,
       "name": "Assets",
       "description": "Financial holdings, real property, physical commodities, digital capital, intangible rights, and luxury store-of-value collectibles",
@@ -2513,115 +2622,6 @@
             "tingling",
             "racing heart",
             "lump in throat"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 15,
-      "name": "Social Media",
-      "description": "Social platforms and internet-native culture. The networks people use, the creators they follow, the shows and channels they watch, the content they make, the communities they join and the memes they share.",
-      "codes": [
-        {
-          "code": "15A",
-          "name": "Social Platforms & Networks",
-          "definition": "Social networks and apps as places people spend time, post and connect. The companies behind them, as businesses, are in 2K.",
-          "seeds": [
-            "tiktok",
-            "instagram",
-            "reddit",
-            "twitter",
-            "snapchat",
-            "threads",
-            "bluesky",
-            "linkedin",
-            "pinterest",
-            "social network"
-          ]
-        },
-        {
-          "code": "15B",
-          "name": "Creators & Influencers",
-          "definition": "Digital-native personalities, YouTubers, streamers, influencers, vloggers, podcast hosts, and social media figures as individual public personas.",
-          "seeds": [
-            "youtuber",
-            "streamer",
-            "influencer",
-            "vlogger",
-            "content creator",
-            "podcaster",
-            "digital creator",
-            "social media star",
-            "gaming creator",
-            "online personality"
-          ]
-        },
-        {
-          "code": "15C",
-          "name": "Content Creation",
-          "definition": "The practice of making and publishing digital content: filming, editing, streaming and posting. The people who do it are in 15B.",
-          "seeds": [
-            "content creation",
-            "video editing",
-            "live streaming",
-            "video creation",
-            "vlogging practice",
-            "short-form video",
-            "content filming",
-            "social video",
-            "online streaming",
-            "creator workflow"
-          ]
-        },
-        {
-          "code": "15D",
-          "name": "Shows, Channels & Podcasts",
-          "definition": "Internet-native media properties, podcasts, audio shows, YouTube channels, web series, streaming shows, and digital broadcast IP.",
-          "seeds": [
-            "the joe rogan experience",
-            "mrbeast",
-            "serial",
-            "hot ones",
-            "the daily",
-            "podcast show",
-            "youtube channel",
-            "web series",
-            "streaming channel",
-            "digital broadcast"
-          ]
-        },
-        {
-          "code": "15E",
-          "name": "Online Communities & Social Use",
-          "definition": "Taking part in social platforms and online communities: following, scrolling, sharing, commenting and belonging to groups, forums and servers.",
-          "seeds": [
-            "social media",
-            "scrolling",
-            "online community",
-            "subreddit",
-            "discord server",
-            "group chat",
-            "comment section",
-            "hashtag",
-            "following",
-            "social feed"
-          ]
-        },
-        {
-          "code": "15F",
-          "name": "Memes, Trends & Virality",
-          "definition": "Memes, meme formats and viral internet artifacts shared and remixed online, such as image macros, reaction GIFs, copypasta, challenges and trending sounds. Meme slang is in 8G.",
-          "seeds": [
-            "meme",
-            "doge",
-            "rickroll",
-            "distracted boyfriend",
-            "reaction gif",
-            "copypasta",
-            "meme template",
-            "viral video",
-            "viral challenge",
-            "trending audio"
           ]
         }
       ]

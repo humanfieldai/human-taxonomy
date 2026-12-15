@@ -37,7 +37,9 @@ def load():
         cat = yaml.safe_load(path.read_text())
         cat["_file"] = path.name
         categories.append(cat)
-    categories.sort(key=lambda c: c["id"])
+    # Display order: by id, unless a category sets display_after to sit after another one.
+    # Codes never change because of this; it only affects the order of the published files.
+    categories.sort(key=lambda c: c.get("display_after", c["id"]) + (0.5 if "display_after" in c else 0))
     return version, reserved, categories
 
 
