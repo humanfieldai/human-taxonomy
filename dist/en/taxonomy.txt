@@ -24,7 +24,6 @@
 3C	Media > Music
 3D	Media > Visual Art & Photography
 3E	Media > Video Games & Interactive
-3F	Media > Digital & Emerging Media
 3G	Media > Folklore, Myths & Urban Legends
 4A	Assets > Finance & Equities
 4B	Assets > Real Estate & Property
@@ -71,7 +70,6 @@
 9M	Persona > Military & Public Service Figures
 9N	Persona > Scientific & Academic Figures
 9O	Persona > Religious & Spiritual Figures
-9P	Persona > Online Creators & Influencers
 9Q	Persona > Authors & Literary Figures
 9R	Persona > Models & Fashion Personalities
 10A	Event > Scheduled Experiences & Shows
@@ -98,7 +96,6 @@
 11O	Pursuit > Beauty & Personal Care
 11P	Pursuit > Family, Parenting & Relationships
 11Q	Pursuit > Personal Finance
-11R	Pursuit > Content Creation
 11S	Pursuit > Pets & Animal Care
 11T	Pursuit > Fitness & Training
 11U	Pursuit > Travel & Exploration
@@ -142,3 +139,9 @@
 14G	Feeling > Anger & Frustration
 14H	Feeling > Calm & Comfort
 14I	Feeling > Bodily & Somatic Sensation
+15A	Social Media > Social Platforms & Networks
+15B	Social Media > Creators & Influencers
+15C	Social Media > Content Creation
+15D	Social Media > Shows, Channels & Podcasts
+15E	Social Media > Online Communities & Social Use
+15F	Social Media > Memes, Trends & Virality

@@ -1,12 +1,24 @@
 {
   "name": "Human Taxonomy",
-  "version": "1.0.0-rc.2",
+  "version": "1.0.0-rc.3",
   "license": "CC-BY-4.0",
   "homepage": "https://humanfield.ai",
   "reserved": [
     {
       "code": "8D",
       "note": "Somatic, Emotional & Felt States. Retired in 1.0.0-rc.2; its scope moved to category 14 Feeling (14A to 14I)."
+    },
+    {
+      "code": "3F",
+      "note": "Digital & Emerging Media. Retired in 1.0.0-rc.3; moved to 15D Shows, Channels & Podcasts."
+    },
+    {
+      "code": "9P",
+      "note": "Online Creators & Influencers. Retired in 1.0.0-rc.3; moved to 15B Creators & Influencers."
+    },
+    {
+      "code": "11R",
+      "note": "Content Creation. Retired in 1.0.0-rc.3; moved to 15C Content Creation."
     }
   ],
   "categories": [
@@ -297,7 +309,7 @@
         {
           "code": "2K",
           "name": "Technology, Electronics & Digital Platforms",
-          "definition": "Commercial consumer electronics marques, computing hardware manufacturers, semiconductor firms, consumer social networks, web platforms, and digital tech enterprises as corporate brand entities.",
+          "definition": "Commercial consumer electronics marques, computing hardware manufacturers, semiconductor firms, web platforms, and digital tech enterprises as corporate brand entities.",
           "seeds": [
             "apple",
             "samsung",
@@ -306,7 +318,7 @@
             "microsoft",
             "tech brand",
             "electronics company",
-            "social platform",
+            "software company",
             "web platform",
             "device maker"
           ]
@@ -384,7 +396,7 @@
     {
       "id": 3,
       "name": "Media",
-      "description": "Creative IP, entertainment franchises, literary works, digital broadcasts, folklore, and catalog rights",
+      "description": "Creative IP, entertainment franchises, literary works, folklore, and catalog rights",
       "codes": [
         {
           "code": "3A",
@@ -469,23 +481,6 @@
             "video game ip",
             "game series",
             "gaming brand"
-          ]
-        },
-        {
-          "code": "3F",
-          "name": "Digital & Emerging Media",
-          "definition": "Internet-native media properties, podcasts, audio shows, YouTube channels, web series, streaming shows, and digital broadcast IP.",
-          "seeds": [
-            "the joe rogan experience",
-            "mrbeast",
-            "serial",
-            "hot ones",
-            "the daily",
-            "podcast show",
-            "youtube channel",
-            "web series",
-            "streaming channel",
-            "digital broadcast"
           ]
         },
         {
@@ -1055,7 +1050,7 @@
     {
       "id": 9,
       "name": "Persona",
-      "description": "Occupational human roles, individual human figures, character archetypes, digital creators, pop culture icons, authors, models, and identity actors",
+      "description": "Occupational human roles, individual human figures, character archetypes, pop culture icons, authors, models, and identity actors",
       "codes": [
         {
           "code": "9A",
@@ -1310,23 +1305,6 @@
             "ordained minister",
             "religious scholar",
             "spiritual teacher"
-          ]
-        },
-        {
-          "code": "9P",
-          "name": "Online Creators & Influencers",
-          "definition": "Digital-native personalities, YouTubers, streamers, influencers, vloggers, podcast hosts, and social media figures as individual public personas.",
-          "seeds": [
-            "youtuber",
-            "streamer",
-            "influencer",
-            "vlogger",
-            "content creator",
-            "podcaster",
-            "digital creator",
-            "social media star",
-            "gaming creator",
-            "online personality"
           ]
         },
         {
@@ -1783,23 +1761,6 @@
             "entrepreneur practice",
             "debt payoff",
             "money management"
-          ]
-        },
-        {
-          "code": "11R",
-          "name": "Content Creation",
-          "definition": "The practice of making and publishing digital content: filming, editing, streaming and posting. The people who do it are in 9P.",
-          "seeds": [
-            "content creation",
-            "video editing",
-            "live streaming",
-            "video creation",
-            "vlogging practice",
-            "short-form video",
-            "content filming",
-            "social video",
-            "online streaming",
-            "creator workflow"
           ]
         },
         {
@@ -2552,6 +2513,115 @@
             "tingling",
             "racing heart",
             "lump in throat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Social Media",
+      "description": "Social platforms and internet-native culture. The networks people use, the creators they follow, the shows and channels they watch, the content they make, the communities they join and the memes they share.",
+      "codes": [
+        {
+          "code": "15A",
+          "name": "Social Platforms & Networks",
+          "definition": "Social networks and apps as places people spend time, post and connect. The companies behind them, as businesses, are in 2K.",
+          "seeds": [
+            "tiktok",
+            "instagram",
+            "reddit",
+            "twitter",
+            "snapchat",
+            "threads",
+            "bluesky",
+            "linkedin",
+            "pinterest",
+            "social network"
+          ]
+        },
+        {
+          "code": "15B",
+          "name": "Creators & Influencers",
+          "definition": "Digital-native personalities, YouTubers, streamers, influencers, vloggers, podcast hosts, and social media figures as individual public personas.",
+          "seeds": [
+            "youtuber",
+            "streamer",
+            "influencer",
+            "vlogger",
+            "content creator",
+            "podcaster",
+            "digital creator",
+            "social media star",
+            "gaming creator",
+            "online personality"
+          ]
+        },
+        {
+          "code": "15C",
+          "name": "Content Creation",
+          "definition": "The practice of making and publishing digital content: filming, editing, streaming and posting. The people who do it are in 15B.",
+          "seeds": [
+            "content creation",
+            "video editing",
+            "live streaming",
+            "video creation",
+            "vlogging practice",
+            "short-form video",
+            "content filming",
+            "social video",
+            "online streaming",
+            "creator workflow"
+          ]
+        },
+        {
+          "code": "15D",
+          "name": "Shows, Channels & Podcasts",
+          "definition": "Internet-native media properties, podcasts, audio shows, YouTube channels, web series, streaming shows, and digital broadcast IP.",
+          "seeds": [
+            "the joe rogan experience",
+            "mrbeast",
+            "serial",
+            "hot ones",
+            "the daily",
+            "podcast show",
+            "youtube channel",
+            "web series",
+            "streaming channel",
+            "digital broadcast"
+          ]
+        },
+        {
+          "code": "15E",
+          "name": "Online Communities & Social Use",
+          "definition": "Taking part in social platforms and online communities: following, scrolling, sharing, commenting and belonging to groups, forums and servers.",
+          "seeds": [
+            "social media",
+            "scrolling",
+            "online community",
+            "subreddit",
+            "discord server",
+            "group chat",
+            "comment section",
+            "hashtag",
+            "following",
+            "social feed"
+          ]
+        },
+        {
+          "code": "15F",
+          "name": "Memes, Trends & Virality",
+          "definition": "Memes, meme formats and viral internet artifacts shared and remixed online, such as image macros, reaction GIFs, copypasta, challenges and trending sounds. Meme slang is in 8G.",
+          "seeds": [
+            "meme",
+            "doge",
+            "rickroll",
+            "distracted boyfriend",
+            "reaction gif",
+            "copypasta",
+            "meme template",
+            "viral video",
+            "viral challenge",
+            "trending audio"
           ]
         }
       ]

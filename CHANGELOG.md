@@ -4,6 +4,22 @@ All notable changes to Human Taxonomy are listed here. Versions follow semantic 
 a **major** version may only add or clarify (codes are never removed), a **minor** version adds codes,
 and a **patch** fixes seeds and definitions.
 
+## 1.0.0-rc.3 (2026-12-14)
+
+### Added
+- Category **15 Social Media**: 15A Social Platforms & Networks · 15B Creators & Influencers · 15C Content Creation · 15D Shows, Channels & Podcasts · 15E Online Communities & Social Use · 15F Memes, Trends & Virality
+- New codes for online communities (15E) and memes (15F)
+
+### Retired
+- **3F Digital & Emerging Media** → 15D
+- **9P Online Creators & Influencers** → 15B
+- **11R Content Creation** → 15C
+
+Seeds and definitions moved with them. The retired codes are reserved and will never be reused.
+
+### Changed
+- 2K no longer covers consumer social networks as places people use (now 15A); it still covers the companies
+
 ## 1.0.0-rc.2 (2026-12-14)
 
 ### Added

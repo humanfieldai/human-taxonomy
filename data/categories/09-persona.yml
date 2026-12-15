@@ -2,7 +2,7 @@
 # Source of truth. Edit here, then run: python scripts/build.py
 id: 9
 name: Persona
-description: Occupational human roles, individual human figures, character archetypes, digital creators,
+description: Occupational human roles, individual human figures, character archetypes,
   pop culture icons, authors, models, and identity actors
 codes:
 - code: 9A
@@ -92,12 +92,6 @@ codes:
     figures.
   seeds: [spiritual leader, religious cleric, monk, theologian, priest, spiritual master, mystic figure,
     ordained minister, religious scholar, spiritual teacher]
-- code: 9P
-  name: Online Creators & Influencers
-  definition: Digital-native personalities, YouTubers, streamers, influencers, vloggers, podcast hosts,
-    and social media figures as individual public personas.
-  seeds: [youtuber, streamer, influencer, vlogger, content creator, podcaster, digital creator, social
-      media star, gaming creator, online personality]
 - code: 9Q
   name: Authors & Literary Figures
   definition: Novelists, poets, playwrights, essayists, and other individual writers recognized as literary
