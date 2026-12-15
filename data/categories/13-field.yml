@@ -1,81 +1,81 @@
-# Human Taxonomy · category 12: Field
+# Human Taxonomy · category 13: Field
 # Source of truth. Edit here, then run: python scripts/build.py
-id: 12
+id: 13
 name: Field
 description: Academic disciplines, empirical sciences, formal mathematical systems, humanities, educational
   research, public policy agencies, macroeconomic indicators, and civil governance
 codes:
-- code: 12A
+- code: 13A
   name: Natural, Physical & Life Sciences
   definition: Empirical laws, fundamental physical principles, chemical structures, cellular biology,
     and biological systems at the cellular, molecular, and organismal levels.
   seeds: [physics, biology, chemistry, thermodynamics, quantum theory, genetics, biochemistry, relativity,
     organic chemistry, cellular biology]
-- code: 12B
+- code: 13B
   name: Cognitive & Behavioral Sciences
   definition: Theoretical and academic study of human cognition, mental processes, social behavior, and
     psychological frameworks—from consciousness and cognitive models to sociology, anthropology, and political
     science.
   seeds: [psychology, sociology, cognitive model, behavioral economics, consciousness theory, anthropology,
     political science, psychoanalysis, social studies, gestalt theory]
-- code: 12C
+- code: 13C
   name: Formal, Mathematical & Systems Sciences
   definition: Pure and applied mathematics, formal logic sciences, mathematical proofs, and abstract systems
     theories of complexity, feedback, and information.
   seeds: [geometry, proof, computer science, systems theory, statistics, calculus, complexity science,
     algebra, data science, game theory]
-- code: 12D
+- code: 13D
   name: Humanities & Cultural Studies
   definition: Academic fields studying human culture, history, philosophy, literary criticism, art history,
     religious studies, and classics.
   seeds: [history discipline, philosophy field, literary studies, art history, cultural studies, linguistics
       field, religious studies, classics discipline, ethnography field, comparative literature]
-- code: 12E
+- code: 13E
   name: Applied & Professional Fields
   definition: Professional academic fields focused on practical application, including clinical medicine,
     healthcare practice, engineering, law, education, and architecture.
   seeds: [medical field, clinical care, patient treatment, engineering discipline, legal discipline, business
       discipline, architecture field, nursing, education discipline, public policy]
-- code: 12F
+- code: 13F
   name: History & Military Studies
   definition: Academic research, historical analysis, military science, strategic history, civilizational
     study, historic battles, and turning-point military incidents.
   seeds: [military history, historical research, historiography, historic battle, military historiography,
     military strategy, battlefield event, ancient history, civilizational study, historical analysis]
-- code: 12G
+- code: 13G
   name: Governance, Policy & Agencies
   definition: Administrative protocols, regulatory filings, bureaucratic processes, civil administrative
     mechanics, state policy bodies, and government-funded scientific, space, or research agencies.
   seeds: [compliance, filing, protocol, regulation, bureaucracy, audit, civil filing, regulatory body,
     space agency, government agency]
-- code: 12H
+- code: 13H
   name: Education & Pedagogy
   definition: Academic studies in instructional theory, curriculum design, learning science, educational
     administration, and pedagogical research.
   seeds: [pedagogy, curriculum design, learning sciences, educational theory, instructional technology,
     special education, educational psychology, literacy studies, higher education, formative assessment]
-- code: 12I
+- code: 13I
   name: Environmental & Earth Sciences
   definition: Scientific disciplines studying planetary systems, atmospheric dynamics, geological structures,
     oceanic processes, climatology, and macro environmental conservation.
   seeds: [climatology, meteorology, oceanography, geology, hydrology, environmental science, earth system,
     soil science, volcanology, paleoclimatology]
-- code: 12J
+- code: 13J
   name: Agricultural & Food Sciences
   definition: Scientific and technical domains studying crop cultivation, soil management, agronomy, animal
     husbandry, and food production technology.
   seeds: [agronomy, animal husbandry, veterinary medicine, crop science, horticulture science, forestry,
     soil chemistry, food science, aquaculture, agricultural economics]
-- code: 12K
+- code: 13K
   name: Communication & Journalism Studies
   definition: Academic research studying mass communication, journalism ethics, media theory, rhetoric,
     public relations, and information dissemination.
   seeds: [mass communication, journalism studies, media theory, public relations research, rhetoric, strategic
       communication, broadcasting studies, digital journalism, media ethics, communication research]
-- code: 12L
+- code: 13L
   name: Economic Concepts & Indicators
   definition: Macroeconomic phenomena, measurable financial indicators, labor market conditions, and economic
-    cycle concepts — distinct from tradable financial instruments (ASSETS 4A) and the academic discipline
-    of economics itself (FIELD 12E).
+    cycle concepts — distinct from tradable financial instruments (ASSETS 5A) and the academic discipline
+    of economics itself (FIELD 13E).
   seeds: [inflation, recession, gdp, unemployment rate, interest rate, trade deficit, supply chain, economic
       growth, wage stagnation, market cycle]

@@ -1,174 +1,174 @@
-# Human Taxonomy · category 11: Pursuit
+# Human Taxonomy · category 12: Pursuit
 # Source of truth. Edit here, then run: python scripts/build.py
-id: 11
+id: 12
 name: Pursuit
 description: Human interest, personal practices, lifestyle habits, hobbies, and health regimens
 codes:
-- code: 11A
+- code: 12A
   name: Competitive Sports & Athletics
   definition: Practicing organized, athletic sports, participating in sports leagues, and active competitive
     athletic pursuits.
   seeds: [athletic, tournament, championship, referee, league, stadium, match, scoring, olympics, team]
-- code: 11B
+- code: 12B
   name: Informal Recreational Activities
   definition: Outdoor leisure, casual exercise, hiking, camping, non-competitive outdoor recreation, jogging,
     run clubs, and physical relaxation.
   seeds: [recreation, leisure, hiking, camping, swimming, surfing, jogging, run club, backpacker, outdoor]
-- code: 11C
+- code: 12C
   name: Crafts, Maker & Materials
   definition: Manual crafting, woodworking, pottery, textile art, handcrafting, and physical maker pursuits.
   seeds: [pottery, knitting, woodworking, painting, crafting, handcraft, quilting, sculpting, weaving,
     papercraft]
-- code: 11D
+- code: 12D
   name: Culinary & Beverage
   definition: Home cooking, baking, mixology, home brewing, gastronomy practices, and culinary preparation
     hobbies.
   seeds: [gastronomy, baking, mixology, culinary, brewing, roasting, sommelier, grilling, confectionery,
     recipe]
-- code: 11E
+- code: 12E
   name: Devotional, Spiritual & Meditative Practices
   definition: Regular prayer, meditation practices, spiritual devotionals, mindfulness, and religious
     ritual habits.
   seeds: [meditation, liturgy, prayer, ritualism, worship, mindfulness, pilgrimage, fasting, devotional,
     sacrament]
-- code: 11F
+- code: 12F
   name: Performing Arts & Instrumentation
   definition: Playing musical instruments, theater acting practice, dance training, and live performance
     rehearsal habits.
   seeds: [instrument practice, theatrical acting, dance performance, orchestral play, stage performance,
     vocal training, rehearsal practice, musical instrumentation, ballet dance, acting craft]
-- code: 11G
+- code: 12G
   name: Collecting
   definition: Collecting physical memorabilia, trading cards, antiquities, stamps, and curating personal
     artifact collections.
   seeds: [numismatics, memorabilia, antiquities, philately, sneaker collecting, scrapbooking, collection,
     archiving, trading cards, vinyl collecting]
-- code: 11H
+- code: 12H
   name: Gardening
   definition: Home gardening, plant cultivation, landscape design, greenhouse care, and amateur botanical
     pursuits.
   seeds: [gardening, botany, horticulture, landscaping, cultivation, greenhouse, planting, pruning, harvest,
     foliage design]
-- code: 11I
+- code: 12I
   name: Board, Card & Strategy Games
   definition: Playing non-digital strategy board games, chess, competitive card games, poker, and tabletop
     tactics.
   seeds: [strategy game, grandmaster play, board game, card game, chess match, poker tournament, bracket
       play, checkmate, bluff strategy, tabletop tactics]
-- code: 11J
+- code: 12J
   name: Media Appreciation
   definition: Watching movies, tracking film franchises, television bingeing, cinema appreciation, and
     film critique habits.
   seeds: [cinephile, movie watching, film streaming, franchise tracking, pop culture, movie reviews, film
       marathon, television watching, box office, screen time]
-- code: 11K
+- code: 12K
   name: Learning & Languages
   definition: Learning foreign languages, vocabulary study, linguistics reading, and self-educational
     study pursuits.
   seeds: [linguistics, polyglot, book reading, studying, self education, vocabulary study, language fluency,
     nonfiction reading, coursework, tutorial]
-- code: 11L
+- code: 12L
   name: Music Fan
   definition: Audiophile music listening, playlist curating, tracking discographies, and dedicated music
     listening habits.
   seeds: [audiophile, discography, music listening, playlist creation, album listening, audio track, music
       genre, audio playback, auditory pursuit, setlist tracking]
-- code: 11M
+- code: 12M
   name: Video Gamer
   definition: Playing video games, single-player campaigns, console gaming, PC gaming, and casual digital
     gameplay habits.
   seeds: [video game, single player, narrative game, questline, open world, gamer, playstation, xbox,
     gameplay, leveling]
-- code: 11N
+- code: 12N
   name: Writing
   definition: Keeping personal journals, creative fiction writing, poetry composition, blogging, and memoir
     writing.
   seeds: [journaling, poetry, fiction writing, blogging, memoir writing, short story, wordsmith, story
       craft, prose, diarist]
-- code: 11O
+- code: 12O
   name: Beauty & Personal Care
   definition: Daily skincare routines, cosmetics applications, hair styling habits, personal grooming,
     and aesthetic self-care.
   seeds: [skincare routine, makeup art, beauty practice, cosmetics routine, hair styling, grooming practice,
     facial care, beauty regime, personal grooming, dermatology care]
-- code: 11P
+- code: 12P
   name: Family, Parenting & Relationships
   definition: Active child-rearing, family life management, relationship nurturing, and domestic household
     parenting habits.
   seeds: [parenting practice, family life, child rearing, relationship care, parental guidance, family
       bonding, marital care, household parenting, kinship practice, family nurture]
-- code: 11Q
+- code: 12Q
   name: Personal Finance
   definition: Personal budgeting, wealth building habits, side-hustle management, frugal living, and debt
     payoff practices.
   seeds: [budget tracking, personal investing, wealth building, financial planning, side hustle, frugal
       living, saving goals, entrepreneur practice, debt payoff, money management]
-- code: 11S
+- code: 12S
   name: Pets & Animal Care
   definition: Household pet ownership, animal care, canine training, agility, grooming, and animal welfare
     practices.
   seeds: [pet care, dog training, domestic pet, house cat, companion dog, canine agility, pet grooming,
     veterinary care, animal rescue, feline care]
-- code: 11T
+- code: 12T
   name: Fitness & Training
   definition: Physical exercise, strength and cardio training, nutrition tracking, and fitness habits
     pursued for health and performance.
   seeds: [workout, nutrition tracking, fitness goals, meal prep, habit tracking, wellness routine, strength
       training, cardio, self improvement practice, body goals]
-- code: 11U
+- code: 12U
   name: Travel & Exploration
   definition: 'Travel as a personal pursuit: planning, journeys and exploring places.'
   seeds: [road trip, backpacking, solo travel, travel planning, sightseeing, itinerary, digital nomad,
     cultural immersion, wanderlust, travel journaling]
-- code: 11V
+- code: 12V
   name: Fashion & Personal Style
   definition: 'Clothing and personal style as a pursuit: building, shopping for and styling a wardrobe.'
   seeds: [personal style, thrifting, outfit planning, wardrobe building, vintage shopping, streetwear,
     capsule wardrobe, tailoring, styling, accessorizing]
-- code: 11W
+- code: 12W
   name: Outdoor Adventure & Extreme Sports
   definition: Climbing, skiing, snowboarding, paddling and other adventure sports pursued for challenge
     and thrill.
   seeds: [rock climbing, bouldering, skiing, snowboarding, kayaking, mountain biking, paragliding, scuba
       diving, trail running, whitewater rafting]
-- code: 11X
+- code: 12X
   name: Fishing, Hunting & Foraging
   definition: Angling, fly fishing, hunting and wild food foraging as personal pursuits.
   seeds: [fishing, fly fishing, angling, deep sea fishing, ice fishing, hunting, bowhunting, foraging,
     mushroom foraging, tackle box]
-- code: 11Y
+- code: 12Y
   name: Puzzles, Trivia & Brain Games
   definition: Crosswords, jigsaw puzzles, trivia, riddles and logic games played for mental challenge.
   seeds: [crossword, sudoku, jigsaw puzzle, trivia night, pub quiz, riddle, logic puzzle, word game, escape
       room, rubiks cube]
-- code: 11Z
+- code: 12Z
   name: Nature Observation
   definition: Birdwatching, stargazing, wildlife watching and nature journaling as observational pursuits.
   seeds: [birdwatching, birding, stargazing, amateur astronomy, wildlife watching, nature journaling,
     whale watching, tide pooling, bird feeder, field guide]
-- code: 11AA
+- code: 12AA
   name: Photography & Visual Art Practice
   definition: Taking photographs, sketching, drawing and amateur visual art as personal creative practice.
   seeds: [photography, film photography, street photography, sketching, drawing, watercolor, digital art,
     photo editing, camera gear, plein air]
-- code: 11BB
+- code: 12BB
   name: Cars & Motoring
   definition: Tuning personal cars, auto restoration hobbies, track-day driving, vehicle detailing, and
     car enthusiast practices.
   seeds: [car tuning, auto restoration, track day, car enthusiast, automotive hobby, garage build, vehicle
       detailing, motorcycle culture, classic car, driving enthusiast]
-- code: 11CC
+- code: 12CC
   name: Home & Renovations
   definition: Home repair work, furniture restoration, interior DIY styling, handyman projects, and home
     renovation practices.
   seeds: [home repair, diy woodworking, interior styling, home improvement, furniture restoration, room
       makeover, handyman craft, fixer upper, home renovation, diy repair]
-- code: 11DD
+- code: 12DD
   name: Volunteering & Community
   definition: Volunteering, mentoring, community organizing and civic participation as personal practice.
   seeds: [volunteering, community service, mentoring, food bank, charity work, neighborhood association,
     fundraising, civic engagement, mutual aid, service club]
-- code: 11EE
+- code: 12EE
   name: Biological & Botanical Health Practices
   definition: Herbal remedies, botanical supplement regimens, biological signaling therapies, natural
     health protocols, and biophilic wellness practices.

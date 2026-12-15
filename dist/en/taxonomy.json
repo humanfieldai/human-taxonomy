@@ -1,24 +1,24 @@
 {
   "name": "Human Taxonomy",
-  "version": "1.0.0-rc.3",
+  "version": "1.0.0-rc.4",
   "license": "CC-BY-4.0",
   "homepage": "https://humanfield.ai",
   "reserved": [
     {
-      "code": "8D",
-      "note": "Somatic, Emotional & Felt States. Retired in 1.0.0-rc.2; its scope moved to category 14 Feeling (14A to 14I)."
+      "code": "4F",
+      "note": "Formerly Digital & Emerging Media; moved to 2D Shows, Channels & Podcasts."
     },
     {
-      "code": "3F",
-      "note": "Digital & Emerging Media. Retired in 1.0.0-rc.3; moved to 15D Shows, Channels & Podcasts."
+      "code": "9D",
+      "note": "Formerly Somatic, Emotional & Felt States; moved to category 15 Feeling."
     },
     {
-      "code": "9P",
-      "note": "Online Creators & Influencers. Retired in 1.0.0-rc.3; moved to 15B Creators & Influencers."
+      "code": "10P",
+      "note": "Formerly Online Creators & Influencers; moved to 2B Creators & Influencers."
     },
     {
-      "code": "11R",
-      "note": "Content Creation. Retired in 1.0.0-rc.3; moved to 15C Content Creation."
+      "code": "12R",
+      "note": "Formerly Content Creation; moved to 2C Content Creation."
     }
   ],
   "categories": [
@@ -133,11 +133,120 @@
     },
     {
       "id": 2,
+      "name": "Social",
+      "description": "Social platforms and internet-native culture. The networks people use, the creators they follow, the shows and channels they watch, the content they make, the communities they join and the memes they share.",
+      "codes": [
+        {
+          "code": "2A",
+          "name": "Social Platforms & Networks",
+          "definition": "Social networks and apps as places people spend time, post and connect. The companies behind them, as businesses, are in 3K.",
+          "seeds": [
+            "tiktok",
+            "instagram",
+            "reddit",
+            "twitter",
+            "snapchat",
+            "threads",
+            "bluesky",
+            "linkedin",
+            "pinterest",
+            "social network"
+          ]
+        },
+        {
+          "code": "2B",
+          "name": "Creators & Influencers",
+          "definition": "Digital-native personalities, YouTubers, streamers, influencers, vloggers, podcast hosts, and social media figures as individual public personas.",
+          "seeds": [
+            "youtuber",
+            "streamer",
+            "influencer",
+            "vlogger",
+            "content creator",
+            "podcaster",
+            "digital creator",
+            "social media star",
+            "gaming creator",
+            "online personality"
+          ]
+        },
+        {
+          "code": "2C",
+          "name": "Content Creation",
+          "definition": "The practice of making and publishing digital content: filming, editing, streaming and posting. The people who do it are in 2B.",
+          "seeds": [
+            "content creation",
+            "video editing",
+            "live streaming",
+            "video creation",
+            "vlogging practice",
+            "short-form video",
+            "content filming",
+            "social video",
+            "online streaming",
+            "creator workflow"
+          ]
+        },
+        {
+          "code": "2D",
+          "name": "Shows, Channels & Podcasts",
+          "definition": "Internet-native media properties, podcasts, audio shows, YouTube channels, web series, streaming shows, and digital broadcast IP.",
+          "seeds": [
+            "the joe rogan experience",
+            "mrbeast",
+            "serial",
+            "hot ones",
+            "the daily",
+            "podcast show",
+            "youtube channel",
+            "web series",
+            "streaming channel",
+            "digital broadcast"
+          ]
+        },
+        {
+          "code": "2E",
+          "name": "Online Communities & Social Use",
+          "definition": "Taking part in social platforms and online communities: following, scrolling, sharing, commenting and belonging to groups, forums and servers.",
+          "seeds": [
+            "social media",
+            "scrolling",
+            "online community",
+            "subreddit",
+            "discord server",
+            "group chat",
+            "comment section",
+            "hashtag",
+            "following",
+            "social feed"
+          ]
+        },
+        {
+          "code": "2F",
+          "name": "Memes, Trends & Virality",
+          "definition": "Memes, meme formats and viral internet artifacts shared and remixed online, such as image macros, reaction GIFs, copypasta, challenges and trending sounds. Meme slang is in 9G.",
+          "seeds": [
+            "meme",
+            "doge",
+            "rickroll",
+            "distracted boyfriend",
+            "reaction gif",
+            "copypasta",
+            "meme template",
+            "viral video",
+            "viral challenge",
+            "trending audio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
       "name": "Brand",
       "description": "Commercial brand identities, corporate entities, publishing houses, broadcasting networks, tech marques, consumer platforms, entertainment titans, cosmetics houses, home goods labels, baby brands, and sports/fitness organizations",
       "codes": [
         {
-          "code": "2A",
+          "code": "3A",
           "name": "Fashion, Jewelry & Luxury Brands",
           "definition": "Commercial fashion apparel, footwear, luxury couture houses, fine jewelry brands, luxury timepiece manufacturers, and designer accessory marques as corporate brand entities.",
           "seeds": [
@@ -154,7 +263,7 @@
           ]
         },
         {
-          "code": "2B",
+          "code": "3B",
           "name": "Retail & E-commerce Brands",
           "definition": "Department stores, big-box retailers, online marketplaces, direct-to-consumer brands and e-commerce platforms as corporate brand entities.",
           "seeds": [
@@ -171,7 +280,7 @@
           ]
         },
         {
-          "code": "2C",
+          "code": "3C",
           "name": "Automotive & Transport",
           "definition": "Vehicle manufacturers, automotive marques, aerospace companies, and personal mobility brand entities.",
           "seeds": [
@@ -188,7 +297,7 @@
           ]
         },
         {
-          "code": "2D",
+          "code": "3D",
           "name": "Corporate & Business",
           "definition": "General enterprise entities, parent conglomerates, holding companies, B2B firms, financial institutions, and general corporate enterprise marks.",
           "seeds": [
@@ -205,7 +314,7 @@
           ]
         },
         {
-          "code": "2E",
+          "code": "3E",
           "name": "Sports, Fitness & Athletic Brands",
           "definition": "Professional sports franchises, competitive athletic leagues, sport-governing bodies, fitness-tech platforms, workout equipment brands, and activewear/lifestyle marks as corporate brand entities.",
           "seeds": [
@@ -222,7 +331,7 @@
           ]
         },
         {
-          "code": "2F",
+          "code": "3F",
           "name": "Financial Services & Fintech Brands",
           "definition": "Banks, card networks, payment processors, insurers, brokerages and fintech apps as consumer-facing brand entities.",
           "seeds": [
@@ -239,7 +348,7 @@
           ]
         },
         {
-          "code": "2G",
+          "code": "3G",
           "name": "Health, Pharma & Wellness Brands",
           "definition": "Pharmaceutical companies, pharmacy chains, health insurers, medical device makers and consumer wellness brands as corporate brand entities.",
           "seeds": [
@@ -256,7 +365,7 @@
           ]
         },
         {
-          "code": "2H",
+          "code": "3H",
           "name": "Travel",
           "definition": "Commercial travel operators, hospitality chains, airlines, cruise lines, and lodging service brand entities.",
           "seeds": [
@@ -273,7 +382,7 @@
           ]
         },
         {
-          "code": "2I",
+          "code": "3I",
           "name": "Food & Restaurants",
           "definition": "Commercial dining franchises, restaurant chains, packaged food brands, beverage makers, and consumer food producers.",
           "seeds": [
@@ -290,7 +399,7 @@
           ]
         },
         {
-          "code": "2J",
+          "code": "3J",
           "name": "Media & Broadcasting",
           "definition": "Television networks, news broadcasters, streaming platforms, cable channels, podcast networks, and publishing houses as commercial brand entities.",
           "seeds": [
@@ -307,7 +416,7 @@
           ]
         },
         {
-          "code": "2K",
+          "code": "3K",
           "name": "Technology, Electronics & Digital Platforms",
           "definition": "Commercial consumer electronics marques, computing hardware manufacturers, semiconductor firms, web platforms, and digital tech enterprises as corporate brand entities.",
           "seeds": [
@@ -324,7 +433,7 @@
           ]
         },
         {
-          "code": "2L",
+          "code": "3L",
           "name": "Experiential & Entertainment Brands",
           "definition": "Commercial entertainment powerhouses, narrative IP houses, theme-park resort brands, animation studios, toy brands, and experiential leisure marks as brand entities.",
           "seeds": [
@@ -341,7 +450,7 @@
           ]
         },
         {
-          "code": "2M",
+          "code": "3M",
           "name": "Beauty, Cosmetics & Personal Care Brands",
           "definition": "Commercial cosmetic brands, skincare houses, fragrance marques, beauty retailers, personal grooming companies, and hair-care brands as corporate brand entities.",
           "seeds": [
@@ -358,7 +467,7 @@
           ]
         },
         {
-          "code": "2N",
+          "code": "3N",
           "name": "Home Goods & Housewares Brands",
           "definition": "Commercial home goods manufacturers, cookware labels, bedding and mattress brands, drinkware makers, home appliance marques, interior decor companies, and domestic lifestyle product enterprises as corporate brand entities.",
           "seeds": [
@@ -375,7 +484,7 @@
           ]
         },
         {
-          "code": "2O",
+          "code": "3O",
           "name": "Baby, Kids & Parenting Brands",
           "definition": "Commercial infant product manufacturers, baby food companies, nursery gear brands, developmental toy makers, children's apparel/gear marks, and pediatric care brands as corporate brand entities.",
           "seeds": [
@@ -394,12 +503,12 @@
       ]
     },
     {
-      "id": 3,
+      "id": 4,
       "name": "Media",
       "description": "Creative IP, entertainment franchises, literary works, folklore, and catalog rights",
       "codes": [
         {
-          "code": "3A",
+          "code": "4A",
           "name": "Literary & Published Works",
           "definition": "Written literary properties, published books, periodicals, print journalism, comic books, graphic novels, and text-based intellectual works.",
           "seeds": [
@@ -416,7 +525,7 @@
           ]
         },
         {
-          "code": "3B",
+          "code": "4B",
           "name": "Film & Television",
           "definition": "Narrative motion picture properties, broadcast television shows, streaming series, cinematic narrative universes, animated franchises, and transmedia screen properties.",
           "seeds": [
@@ -433,7 +542,7 @@
           ]
         },
         {
-          "code": "3C",
+          "code": "4C",
           "name": "Music",
           "definition": "Recorded audio catalogs, song rights libraries, master recordings, musical releases, and commercially owned audio IP.",
           "seeds": [
@@ -450,7 +559,7 @@
           ]
         },
         {
-          "code": "3D",
+          "code": "4D",
           "name": "Visual Art & Photography",
           "definition": "Paintings, sculptures, photographs, prints and other visual artworks as creative works and collections.",
           "seeds": [
@@ -467,7 +576,7 @@
           ]
         },
         {
-          "code": "3E",
+          "code": "4E",
           "name": "Video Games & Interactive",
           "definition": "Interactive entertainment properties, video game series, game universes, playable digital IP, and cross-platform interactive character franchises.",
           "seeds": [
@@ -484,7 +593,7 @@
           ]
         },
         {
-          "code": "3G",
+          "code": "4G",
           "name": "Folklore, Myths & Urban Legends",
           "definition": "Traditional folklore, urban legends, mythologies, creepypastas, folk tales, internet lore, and un-published narrative legends as cultural story properties.",
           "seeds": [
@@ -503,121 +612,12 @@
       ]
     },
     {
-      "id": 15,
-      "name": "Social",
-      "description": "Social platforms and internet-native culture. The networks people use, the creators they follow, the shows and channels they watch, the content they make, the communities they join and the memes they share.",
-      "codes": [
-        {
-          "code": "15A",
-          "name": "Social Platforms & Networks",
-          "definition": "Social networks and apps as places people spend time, post and connect. The companies behind them, as businesses, are in 2K.",
-          "seeds": [
-            "tiktok",
-            "instagram",
-            "reddit",
-            "twitter",
-            "snapchat",
-            "threads",
-            "bluesky",
-            "linkedin",
-            "pinterest",
-            "social network"
-          ]
-        },
-        {
-          "code": "15B",
-          "name": "Creators & Influencers",
-          "definition": "Digital-native personalities, YouTubers, streamers, influencers, vloggers, podcast hosts, and social media figures as individual public personas.",
-          "seeds": [
-            "youtuber",
-            "streamer",
-            "influencer",
-            "vlogger",
-            "content creator",
-            "podcaster",
-            "digital creator",
-            "social media star",
-            "gaming creator",
-            "online personality"
-          ]
-        },
-        {
-          "code": "15C",
-          "name": "Content Creation",
-          "definition": "The practice of making and publishing digital content: filming, editing, streaming and posting. The people who do it are in 15B.",
-          "seeds": [
-            "content creation",
-            "video editing",
-            "live streaming",
-            "video creation",
-            "vlogging practice",
-            "short-form video",
-            "content filming",
-            "social video",
-            "online streaming",
-            "creator workflow"
-          ]
-        },
-        {
-          "code": "15D",
-          "name": "Shows, Channels & Podcasts",
-          "definition": "Internet-native media properties, podcasts, audio shows, YouTube channels, web series, streaming shows, and digital broadcast IP.",
-          "seeds": [
-            "the joe rogan experience",
-            "mrbeast",
-            "serial",
-            "hot ones",
-            "the daily",
-            "podcast show",
-            "youtube channel",
-            "web series",
-            "streaming channel",
-            "digital broadcast"
-          ]
-        },
-        {
-          "code": "15E",
-          "name": "Online Communities & Social Use",
-          "definition": "Taking part in social platforms and online communities: following, scrolling, sharing, commenting and belonging to groups, forums and servers.",
-          "seeds": [
-            "social media",
-            "scrolling",
-            "online community",
-            "subreddit",
-            "discord server",
-            "group chat",
-            "comment section",
-            "hashtag",
-            "following",
-            "social feed"
-          ]
-        },
-        {
-          "code": "15F",
-          "name": "Memes, Trends & Virality",
-          "definition": "Memes, meme formats and viral internet artifacts shared and remixed online, such as image macros, reaction GIFs, copypasta, challenges and trending sounds. Meme slang is in 8G.",
-          "seeds": [
-            "meme",
-            "doge",
-            "rickroll",
-            "distracted boyfriend",
-            "reaction gif",
-            "copypasta",
-            "meme template",
-            "viral video",
-            "viral challenge",
-            "trending audio"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 4,
+      "id": 5,
       "name": "Assets",
       "description": "Financial holdings, real property, physical commodities, digital capital, intangible rights, and luxury store-of-value collectibles",
       "codes": [
         {
-          "code": "4A",
+          "code": "5A",
           "name": "Finance & Equities",
           "definition": "Publicly traded stocks, government bonds, monetary instruments, mutual funds, annuities, and capital market debt/equity securities.",
           "seeds": [
@@ -634,7 +634,7 @@
           ]
         },
         {
-          "code": "4B",
+          "code": "5B",
           "name": "Real Estate & Property",
           "definition": "Land parcels, residential holdings, commercial real estate, industrial developments, REITs, and physical real property rights.",
           "seeds": [
@@ -651,7 +651,7 @@
           ]
         },
         {
-          "code": "4C",
+          "code": "5C",
           "name": "Commodities & Physical Assets",
           "definition": "Physical raw commodities, precious metals, natural resources, equipment reserves, and tangible store-of-value material assets.",
           "seeds": [
@@ -668,7 +668,7 @@
           ]
         },
         {
-          "code": "4D",
+          "code": "5D",
           "name": "Alternative & Digital Holdings",
           "definition": "Financial holdings in alternative and digital assets, such as crypto funds, private equity and venture stakes, viewed as investments.",
           "seeds": [
@@ -685,7 +685,7 @@
           ]
         },
         {
-          "code": "4E",
+          "code": "5E",
           "name": "Intellectual & Intangible Property",
           "definition": "Commercial patent rights, trademarks, proprietary brand equity, licensing rights, trade secrets, and intangible corporate valuations.",
           "seeds": [
@@ -702,7 +702,7 @@
           ]
         },
         {
-          "code": "4F",
+          "code": "5F",
           "name": "Luxury & Collectible Assets",
           "definition": "High-value tangible collectibles, fine art, rare vintage wines, luxury timepieces, classic collector automobiles, jewelry, and alternative luxury store-of-value holdings.",
           "seeds": [
@@ -721,12 +721,12 @@
       ]
     },
     {
-      "id": 5,
+      "id": 6,
       "name": "Matter",
       "description": "Physical substances, elemental compounds, and engineered materials",
       "codes": [
         {
-          "code": "5A",
+          "code": "6A",
           "name": "Raw Earth Materials & Ores",
           "definition": "Unrefined geological minerals, mined ores, rocks, sediment, and raw terrestrial compounds extracted from the earth.",
           "seeds": [
@@ -743,7 +743,7 @@
           ]
         },
         {
-          "code": "5B",
+          "code": "6B",
           "name": "Organic Substances & Biomass",
           "definition": "Biological materials derived from living organisms, raw plant fibers, animal products, and organic timber prior to manufacturing.",
           "seeds": [
@@ -760,7 +760,7 @@
           ]
         },
         {
-          "code": "5C",
+          "code": "6C",
           "name": "Base Chemical Elements & Compounds",
           "definition": "Pure elemental chemistry, molecular compounds, chemical agents, acids, bases, and reactive chemical substances.",
           "seeds": [
@@ -777,7 +777,7 @@
           ]
         },
         {
-          "code": "5D",
+          "code": "6D",
           "name": "High-Performance & Engineered Materials",
           "definition": "Synthesized alloys, composite materials, technical ceramics, nanomaterials, and advanced manufactured physical elements.",
           "seeds": [
@@ -794,7 +794,7 @@
           ]
         },
         {
-          "code": "5E",
+          "code": "6E",
           "name": "Non-Solid States & Atmospheric Phenomena",
           "definition": "Fluids, gaseous substances, plasma states, weather vapors, fog emissions, atmospheric gases, and non-rigid physical states.",
           "seeds": [
@@ -811,7 +811,7 @@
           ]
         },
         {
-          "code": "5F",
+          "code": "6F",
           "name": "Micro-Mass, Cellular & Quantum Particles",
           "definition": "Powders, microscopic biological spores, aerosols, airborne dust, subatomic scale particles, photons, and quantum matter.",
           "seeds": [
@@ -828,9 +828,9 @@
           ]
         },
         {
-          "code": "5G",
+          "code": "6G",
           "name": "Foods, Dishes & Ingredients",
-          "definition": "Food and drink as things: dishes, ingredients and beverages, as distinct from cooking (11D) and food brands (2I).",
+          "definition": "Food and drink as things: dishes, ingredients and beverages, as distinct from cooking (12D) and food brands (3I).",
           "seeds": [
             "ice cream",
             "sourdough",
@@ -847,14 +847,14 @@
       ]
     },
     {
-      "id": 6,
+      "id": 7,
       "name": "Nature",
       "description": "Living organisms as subjects: animals, plants and fungi, in the wild or in human care.",
       "codes": [
         {
-          "code": "6A",
+          "code": "7A",
           "name": "Animals & Wildlife",
-          "definition": "Animals as living beings: species, wildlife and animal behavior, as distinct from pet care (11S).",
+          "definition": "Animals as living beings: species, wildlife and animal behavior, as distinct from pet care (12S).",
           "seeds": [
             "wolf",
             "octopus",
@@ -869,9 +869,9 @@
           ]
         },
         {
-          "code": "6B",
+          "code": "7B",
           "name": "Plants & Trees",
-          "definition": "Plants as living organisms: trees, flowers and plant species, as distinct from gardening (11H) and plant material (5B).",
+          "definition": "Plants as living organisms: trees, flowers and plant species, as distinct from gardening (12H) and plant material (6B).",
           "seeds": [
             "oak",
             "redwood",
@@ -886,7 +886,7 @@
           ]
         },
         {
-          "code": "6C",
+          "code": "7C",
           "name": "Fungi & Microorganisms",
           "definition": "Fungi, yeasts, molds and microbes as living organisms.",
           "seeds": [
@@ -905,12 +905,12 @@
       ]
     },
     {
-      "id": 7,
+      "id": 8,
       "name": "Era",
       "description": "Historical periods, design movements, technological movements, subcultures, and time triggers",
       "codes": [
         {
-          "code": "7A",
+          "code": "8A",
           "name": "Design & Aesthetic Movements",
           "definition": "Historic design styles, artistic periods, architectural aesthetics, and visual movement conventions.",
           "seeds": [
@@ -927,7 +927,7 @@
           ]
         },
         {
-          "code": "7B",
+          "code": "8B",
           "name": "Historical Periods",
           "definition": "Human historical epochs, centuries, civilizational eras, political dynasties, and defined historical time periods.",
           "seeds": [
@@ -944,7 +944,7 @@
           ]
         },
         {
-          "code": "7C",
+          "code": "8C",
           "name": "Geologic & Cosmological Time",
           "definition": "Prehistoric earth epochs, geologic time strata, cosmological ages, and deep planetary evolutionary timeframes.",
           "seeds": [
@@ -961,7 +961,7 @@
           ]
         },
         {
-          "code": "7D",
+          "code": "8D",
           "name": "Speculative & Sci-Fi Timelines",
           "definition": "Fictional timelines, futuristic sci-fi horizons, mythic lore periods, and speculative world-building time settings.",
           "seeds": [
@@ -978,7 +978,7 @@
           ]
         },
         {
-          "code": "7E",
+          "code": "8E",
           "name": "Subcultures",
           "definition": "Digital-native micro-trends, viral online aesthetic waves, offline subcultural tribes, affinity cliques, and fandom communities.",
           "seeds": [
@@ -995,7 +995,7 @@
           ]
         },
         {
-          "code": "7F",
+          "code": "8F",
           "name": "Experiential & Psychological Time Triggers",
           "definition": "Human life-stage milestones, generational memories, psychological retrospective anchors, and personal experiential time horizons.",
           "seeds": [
@@ -1012,7 +1012,7 @@
           ]
         },
         {
-          "code": "7G",
+          "code": "8G",
           "name": "Technological & Socioeconomic Movements",
           "definition": "Civilizational movements defined by major technological transformations, industrial revolutions, economic paradigm shifts, and global infrastructural leaps.",
           "seeds": [
@@ -1031,12 +1031,12 @@
       ]
     },
     {
-      "id": 8,
+      "id": 9,
       "name": "Theory",
       "description": "Purely non-institutional abstract constructs, philosophies, legal doctrines, notation codes, vernacular slang, and critical frameworks",
       "codes": [
         {
-          "code": "8A",
+          "code": "9A",
           "name": "Philosophies & Ideologies",
           "definition": "Systemized philosophical models, ethical frameworks, political ideologies, and formal systems of thought.",
           "seeds": [
@@ -1053,7 +1053,7 @@
           ]
         },
         {
-          "code": "8B",
+          "code": "9B",
           "name": "Legal & Law",
           "definition": "Jurisprudence principles, constitutional doctrines, legal rights theories, and abstract statutory frameworks.",
           "seeds": [
@@ -1070,7 +1070,7 @@
           ]
         },
         {
-          "code": "8C",
+          "code": "9C",
           "name": "Taxonomy & Classification",
           "definition": "Formal categorizing schemes, data ontologies, indexing grids, structural taxonomies, and hierarchical sorting theories.",
           "seeds": [
@@ -1087,7 +1087,7 @@
           ]
         },
         {
-          "code": "8E",
+          "code": "9E",
           "name": "Notation & Symbolic Codes",
           "definition": "Human-created symbolic alphabets, musical scores, numeric ciphers, cryptographic shorthand, and structured notation systems.",
           "seeds": [
@@ -1104,7 +1104,7 @@
           ]
         },
         {
-          "code": "8F",
+          "code": "9F",
           "name": "Aesthetics & Critical Theory",
           "definition": "Theoretical models for analyzing visual art, literary meaning, cultural signs, post-structural philosophy, and human interpretation of beauty.",
           "seeds": [
@@ -1121,7 +1121,7 @@
           ]
         },
         {
-          "code": "8G",
+          "code": "9G",
           "name": "Vernacular, Slang & Idioms",
           "definition": "Living spoken vernacular, internet slang, colloquialisms, idioms, meme catchphrases, regional dialects, and informal linguistic jargon.",
           "seeds": [
@@ -1138,9 +1138,9 @@
           ]
         },
         {
-          "code": "8H",
+          "code": "9H",
           "name": "Languages & Dialects",
-          "definition": "Natural languages, dialects and sign languages as subjects, as distinct from learning them (11K).",
+          "definition": "Natural languages, dialects and sign languages as subjects, as distinct from learning them (12K).",
           "seeds": [
             "english",
             "mandarin",
@@ -1157,12 +1157,12 @@
       ]
     },
     {
-      "id": 9,
+      "id": 10,
       "name": "Persona",
       "description": "Occupational human roles, individual human figures, character archetypes, pop culture icons, authors, models, and identity actors",
       "codes": [
         {
-          "code": "9A",
+          "code": "10A",
           "name": "High-Skilled Professions",
           "definition": "Specialized human vocations, professional practitioners, technical crafts, and skilled labor trades.",
           "seeds": [
@@ -1179,7 +1179,7 @@
           ]
         },
         {
-          "code": "9B",
+          "code": "10B",
           "name": "Narrative & Character Archetypes",
           "definition": "Fictional characters, pop culture icons, story archetypes, mythological figures, and narrative role models across literature, screen, and folklore.",
           "seeds": [
@@ -1196,7 +1196,7 @@
           ]
         },
         {
-          "code": "9C",
+          "code": "10C",
           "name": "Curators & Culture",
           "definition": "Cultural archivists, museum curators, tastemakers, institutional stewards, and preservation gatekeepers.",
           "seeds": [
@@ -1213,7 +1213,7 @@
           ]
         },
         {
-          "code": "9D",
+          "code": "10D",
           "name": "Visual Artists & Designers",
           "definition": "Painters, sculptors, photographers, illustrators and designers as individual creative figures.",
           "seeds": [
@@ -1230,9 +1230,9 @@
           ]
         },
         {
-          "code": "9E",
+          "code": "10E",
           "name": "Journalists & Commentators",
-          "definition": "Reporters, editors, news anchors, columnists, critics and pundits as individual public figures, distinct from literary authors (9Q).",
+          "definition": "Reporters, editors, news anchors, columnists, critics and pundits as individual public figures, distinct from literary authors (10Q).",
           "seeds": [
             "journalist",
             "reporter",
@@ -1247,7 +1247,7 @@
           ]
         },
         {
-          "code": "9F",
+          "code": "10F",
           "name": "Entertainment & Performing Figures",
           "definition": "Stage and screen performers, traditional film actors, theatrical actors, and entertainment show-business figures.",
           "seeds": [
@@ -1264,7 +1264,7 @@
           ]
         },
         {
-          "code": "9G",
+          "code": "10G",
           "name": "Music & Recording Artists",
           "definition": "Vocalists, musicians, recording artists, band members, composers, and performing music figures.",
           "seeds": [
@@ -1281,7 +1281,7 @@
           ]
         },
         {
-          "code": "9H",
+          "code": "10H",
           "name": "Athletes & Sports",
           "definition": "Individual sports competitors, professional athletes, olympians, and competitive athletic figures.",
           "seeds": [
@@ -1298,7 +1298,7 @@
           ]
         },
         {
-          "code": "9I",
+          "code": "10I",
           "name": "Business, Tech & Innovation Figures",
           "definition": "Corporate executives, startup founders, tech pioneers, venture investors, and commercial business leaders.",
           "seeds": [
@@ -1315,7 +1315,7 @@
           ]
         },
         {
-          "code": "9J",
+          "code": "10J",
           "name": "Political Figures",
           "definition": "Elected political leaders, government officials, diplomats, legislators, and public service statesmen.",
           "seeds": [
@@ -1332,7 +1332,7 @@
           ]
         },
         {
-          "code": "9K",
+          "code": "10K",
           "name": "Activists & Advocacy",
           "definition": "Social reformers, political campaigners, humanitarians, community organizers, and grassroots movement leaders.",
           "seeds": [
@@ -1349,7 +1349,7 @@
           ]
         },
         {
-          "code": "9L",
+          "code": "10L",
           "name": "Explorers & Adventurers",
           "definition": "Astronauts, polar explorers, mountaineers, navigators and adventurers known for exploration and expeditions.",
           "seeds": [
@@ -1366,7 +1366,7 @@
           ]
         },
         {
-          "code": "9M",
+          "code": "10M",
           "name": "Military & Public Service Figures",
           "definition": "Soldiers, veterans, firefighters, police officers, paramedics and other uniformed public servants as individual figures.",
           "seeds": [
@@ -1383,7 +1383,7 @@
           ]
         },
         {
-          "code": "9N",
+          "code": "10N",
           "name": "Scientific & Academic Figures",
           "definition": "Research scientists, university professors, academic scholars, laboratory researchers, and domain scholars.",
           "seeds": [
@@ -1400,7 +1400,7 @@
           ]
         },
         {
-          "code": "9O",
+          "code": "10O",
           "name": "Religious & Spiritual Figures",
           "definition": "Ordained clergy, spiritual masters, theologians, monastics, priests, and religious leadership figures.",
           "seeds": [
@@ -1417,7 +1417,7 @@
           ]
         },
         {
-          "code": "9Q",
+          "code": "10Q",
           "name": "Authors & Literary Figures",
           "definition": "Novelists, poets, playwrights, essayists, and other individual writers recognized as literary authorial figures — distinct from their published works and from journalists or academic writers.",
           "seeds": [
@@ -1434,7 +1434,7 @@
           ]
         },
         {
-          "code": "9R",
+          "code": "10R",
           "name": "Models & Fashion Personalities",
           "definition": "High-fashion models, supermodels, runway icons, commercial print models, fashion ambassadors, and style figures as individual public personas.",
           "seeds": [
@@ -1453,12 +1453,12 @@
       ]
     },
     {
-      "id": 10,
+      "id": 11,
       "name": "Event",
       "description": "Scheduled shows, social gatherings, operations, natural hazards, human public safety disasters, and historical geopolitical conflicts",
       "codes": [
         {
-          "code": "10A",
+          "code": "11A",
           "name": "Scheduled Experiences & Shows",
           "definition": "Ticketed, planned cultural performances, live theater shows, concerts, exhibitions, and spectacle events.",
           "seeds": [
@@ -1475,7 +1475,7 @@
           ]
         },
         {
-          "code": "10B",
+          "code": "11B",
           "name": "Gatherings & Celebrations",
           "definition": "Social celebrations, personal milestones, weddings, ceremonial rites, parties, and community gatherings.",
           "seeds": [
@@ -1492,7 +1492,7 @@
           ]
         },
         {
-          "code": "10C",
+          "code": "11C",
           "name": "Operations & Mobilizations",
           "definition": "Large-scale organizational deployments, emergency mobilizations, volunteer campaigns, and coordinated missions.",
           "seeds": [
@@ -1509,7 +1509,7 @@
           ]
         },
         {
-          "code": "10D",
+          "code": "11D",
           "name": "Sporting Events & Competitions",
           "definition": "Named sporting events, tournaments, championships, races and competitive matches as scheduled events.",
           "seeds": [
@@ -1526,7 +1526,7 @@
           ]
         },
         {
-          "code": "10E",
+          "code": "11E",
           "name": "Natural & Geological Events",
           "definition": "Acute geological or meteorological natural hazards, sudden earthquakes, storms, volcanic eruptions, and natural disasters.",
           "seeds": [
@@ -1543,7 +1543,7 @@
           ]
         },
         {
-          "code": "10F",
+          "code": "11F",
           "name": "Human-Caused Disasters & Pandemics",
           "definition": "Industrial accidents, environmental chemical spills, viral pandemics, and man-made public safety crises.",
           "seeds": [
@@ -1560,7 +1560,7 @@
           ]
         },
         {
-          "code": "10G",
+          "code": "11G",
           "name": "Geopolitical Conflicts, Wars & Revolutions",
           "definition": "Named international wars, historic military conflicts, political revolutions, civil unrest incidents, treaties, and socio-political historical crises.",
           "seeds": [
@@ -1579,12 +1579,12 @@
       ]
     },
     {
-      "id": 11,
+      "id": 12,
       "name": "Pursuit",
       "description": "Human interest, personal practices, lifestyle habits, hobbies, and health regimens",
       "codes": [
         {
-          "code": "11A",
+          "code": "12A",
           "name": "Competitive Sports & Athletics",
           "definition": "Practicing organized, athletic sports, participating in sports leagues, and active competitive athletic pursuits.",
           "seeds": [
@@ -1601,7 +1601,7 @@
           ]
         },
         {
-          "code": "11B",
+          "code": "12B",
           "name": "Informal Recreational Activities",
           "definition": "Outdoor leisure, casual exercise, hiking, camping, non-competitive outdoor recreation, jogging, run clubs, and physical relaxation.",
           "seeds": [
@@ -1618,7 +1618,7 @@
           ]
         },
         {
-          "code": "11C",
+          "code": "12C",
           "name": "Crafts, Maker & Materials",
           "definition": "Manual crafting, woodworking, pottery, textile art, handcrafting, and physical maker pursuits.",
           "seeds": [
@@ -1635,7 +1635,7 @@
           ]
         },
         {
-          "code": "11D",
+          "code": "12D",
           "name": "Culinary & Beverage",
           "definition": "Home cooking, baking, mixology, home brewing, gastronomy practices, and culinary preparation hobbies.",
           "seeds": [
@@ -1652,7 +1652,7 @@
           ]
         },
         {
-          "code": "11E",
+          "code": "12E",
           "name": "Devotional, Spiritual & Meditative Practices",
           "definition": "Regular prayer, meditation practices, spiritual devotionals, mindfulness, and religious ritual habits.",
           "seeds": [
@@ -1669,7 +1669,7 @@
           ]
         },
         {
-          "code": "11F",
+          "code": "12F",
           "name": "Performing Arts & Instrumentation",
           "definition": "Playing musical instruments, theater acting practice, dance training, and live performance rehearsal habits.",
           "seeds": [
@@ -1686,7 +1686,7 @@
           ]
         },
         {
-          "code": "11G",
+          "code": "12G",
           "name": "Collecting",
           "definition": "Collecting physical memorabilia, trading cards, antiquities, stamps, and curating personal artifact collections.",
           "seeds": [
@@ -1703,7 +1703,7 @@
           ]
         },
         {
-          "code": "11H",
+          "code": "12H",
           "name": "Gardening",
           "definition": "Home gardening, plant cultivation, landscape design, greenhouse care, and amateur botanical pursuits.",
           "seeds": [
@@ -1720,7 +1720,7 @@
           ]
         },
         {
-          "code": "11I",
+          "code": "12I",
           "name": "Board, Card & Strategy Games",
           "definition": "Playing non-digital strategy board games, chess, competitive card games, poker, and tabletop tactics.",
           "seeds": [
@@ -1737,7 +1737,7 @@
           ]
         },
         {
-          "code": "11J",
+          "code": "12J",
           "name": "Media Appreciation",
           "definition": "Watching movies, tracking film franchises, television bingeing, cinema appreciation, and film critique habits.",
           "seeds": [
@@ -1754,7 +1754,7 @@
           ]
         },
         {
-          "code": "11K",
+          "code": "12K",
           "name": "Learning & Languages",
           "definition": "Learning foreign languages, vocabulary study, linguistics reading, and self-educational study pursuits.",
           "seeds": [
@@ -1771,7 +1771,7 @@
           ]
         },
         {
-          "code": "11L",
+          "code": "12L",
           "name": "Music Fan",
           "definition": "Audiophile music listening, playlist curating, tracking discographies, and dedicated music listening habits.",
           "seeds": [
@@ -1788,7 +1788,7 @@
           ]
         },
         {
-          "code": "11M",
+          "code": "12M",
           "name": "Video Gamer",
           "definition": "Playing video games, single-player campaigns, console gaming, PC gaming, and casual digital gameplay habits.",
           "seeds": [
@@ -1805,7 +1805,7 @@
           ]
         },
         {
-          "code": "11N",
+          "code": "12N",
           "name": "Writing",
           "definition": "Keeping personal journals, creative fiction writing, poetry composition, blogging, and memoir writing.",
           "seeds": [
@@ -1822,7 +1822,7 @@
           ]
         },
         {
-          "code": "11O",
+          "code": "12O",
           "name": "Beauty & Personal Care",
           "definition": "Daily skincare routines, cosmetics applications, hair styling habits, personal grooming, and aesthetic self-care.",
           "seeds": [
@@ -1839,7 +1839,7 @@
           ]
         },
         {
-          "code": "11P",
+          "code": "12P",
           "name": "Family, Parenting & Relationships",
           "definition": "Active child-rearing, family life management, relationship nurturing, and domestic household parenting habits.",
           "seeds": [
@@ -1856,7 +1856,7 @@
           ]
         },
         {
-          "code": "11Q",
+          "code": "12Q",
           "name": "Personal Finance",
           "definition": "Personal budgeting, wealth building habits, side-hustle management, frugal living, and debt payoff practices.",
           "seeds": [
@@ -1873,7 +1873,7 @@
           ]
         },
         {
-          "code": "11S",
+          "code": "12S",
           "name": "Pets & Animal Care",
           "definition": "Household pet ownership, animal care, canine training, agility, grooming, and animal welfare practices.",
           "seeds": [
@@ -1890,7 +1890,7 @@
           ]
         },
         {
-          "code": "11T",
+          "code": "12T",
           "name": "Fitness & Training",
           "definition": "Physical exercise, strength and cardio training, nutrition tracking, and fitness habits pursued for health and performance.",
           "seeds": [
@@ -1907,7 +1907,7 @@
           ]
         },
         {
-          "code": "11U",
+          "code": "12U",
           "name": "Travel & Exploration",
           "definition": "Travel as a personal pursuit: planning, journeys and exploring places.",
           "seeds": [
@@ -1924,7 +1924,7 @@
           ]
         },
         {
-          "code": "11V",
+          "code": "12V",
           "name": "Fashion & Personal Style",
           "definition": "Clothing and personal style as a pursuit: building, shopping for and styling a wardrobe.",
           "seeds": [
@@ -1941,7 +1941,7 @@
           ]
         },
         {
-          "code": "11W",
+          "code": "12W",
           "name": "Outdoor Adventure & Extreme Sports",
           "definition": "Climbing, skiing, snowboarding, paddling and other adventure sports pursued for challenge and thrill.",
           "seeds": [
@@ -1958,7 +1958,7 @@
           ]
         },
         {
-          "code": "11X",
+          "code": "12X",
           "name": "Fishing, Hunting & Foraging",
           "definition": "Angling, fly fishing, hunting and wild food foraging as personal pursuits.",
           "seeds": [
@@ -1975,7 +1975,7 @@
           ]
         },
         {
-          "code": "11Y",
+          "code": "12Y",
           "name": "Puzzles, Trivia & Brain Games",
           "definition": "Crosswords, jigsaw puzzles, trivia, riddles and logic games played for mental challenge.",
           "seeds": [
@@ -1992,7 +1992,7 @@
           ]
         },
         {
-          "code": "11Z",
+          "code": "12Z",
           "name": "Nature Observation",
           "definition": "Birdwatching, stargazing, wildlife watching and nature journaling as observational pursuits.",
           "seeds": [
@@ -2009,7 +2009,7 @@
           ]
         },
         {
-          "code": "11AA",
+          "code": "12AA",
           "name": "Photography & Visual Art Practice",
           "definition": "Taking photographs, sketching, drawing and amateur visual art as personal creative practice.",
           "seeds": [
@@ -2026,7 +2026,7 @@
           ]
         },
         {
-          "code": "11BB",
+          "code": "12BB",
           "name": "Cars & Motoring",
           "definition": "Tuning personal cars, auto restoration hobbies, track-day driving, vehicle detailing, and car enthusiast practices.",
           "seeds": [
@@ -2043,7 +2043,7 @@
           ]
         },
         {
-          "code": "11CC",
+          "code": "12CC",
           "name": "Home & Renovations",
           "definition": "Home repair work, furniture restoration, interior DIY styling, handyman projects, and home renovation practices.",
           "seeds": [
@@ -2060,7 +2060,7 @@
           ]
         },
         {
-          "code": "11DD",
+          "code": "12DD",
           "name": "Volunteering & Community",
           "definition": "Volunteering, mentoring, community organizing and civic participation as personal practice.",
           "seeds": [
@@ -2077,7 +2077,7 @@
           ]
         },
         {
-          "code": "11EE",
+          "code": "12EE",
           "name": "Biological & Botanical Health Practices",
           "definition": "Herbal remedies, botanical supplement regimens, biological signaling therapies, natural health protocols, and biophilic wellness practices.",
           "seeds": [
@@ -2096,12 +2096,12 @@
       ]
     },
     {
-      "id": 12,
+      "id": 13,
       "name": "Field",
       "description": "Academic disciplines, empirical sciences, formal mathematical systems, humanities, educational research, public policy agencies, macroeconomic indicators, and civil governance",
       "codes": [
         {
-          "code": "12A",
+          "code": "13A",
           "name": "Natural, Physical & Life Sciences",
           "definition": "Empirical laws, fundamental physical principles, chemical structures, cellular biology, and biological systems at the cellular, molecular, and organismal levels.",
           "seeds": [
@@ -2118,7 +2118,7 @@
           ]
         },
         {
-          "code": "12B",
+          "code": "13B",
           "name": "Cognitive & Behavioral Sciences",
           "definition": "Theoretical and academic study of human cognition, mental processes, social behavior, and psychological frameworks—from consciousness and cognitive models to sociology, anthropology, and political science.",
           "seeds": [
@@ -2135,7 +2135,7 @@
           ]
         },
         {
-          "code": "12C",
+          "code": "13C",
           "name": "Formal, Mathematical & Systems Sciences",
           "definition": "Pure and applied mathematics, formal logic sciences, mathematical proofs, and abstract systems theories of complexity, feedback, and information.",
           "seeds": [
@@ -2152,7 +2152,7 @@
           ]
         },
         {
-          "code": "12D",
+          "code": "13D",
           "name": "Humanities & Cultural Studies",
           "definition": "Academic fields studying human culture, history, philosophy, literary criticism, art history, religious studies, and classics.",
           "seeds": [
@@ -2169,7 +2169,7 @@
           ]
         },
         {
-          "code": "12E",
+          "code": "13E",
           "name": "Applied & Professional Fields",
           "definition": "Professional academic fields focused on practical application, including clinical medicine, healthcare practice, engineering, law, education, and architecture.",
           "seeds": [
@@ -2186,7 +2186,7 @@
           ]
         },
         {
-          "code": "12F",
+          "code": "13F",
           "name": "History & Military Studies",
           "definition": "Academic research, historical analysis, military science, strategic history, civilizational study, historic battles, and turning-point military incidents.",
           "seeds": [
@@ -2203,7 +2203,7 @@
           ]
         },
         {
-          "code": "12G",
+          "code": "13G",
           "name": "Governance, Policy & Agencies",
           "definition": "Administrative protocols, regulatory filings, bureaucratic processes, civil administrative mechanics, state policy bodies, and government-funded scientific, space, or research agencies.",
           "seeds": [
@@ -2220,7 +2220,7 @@
           ]
         },
         {
-          "code": "12H",
+          "code": "13H",
           "name": "Education & Pedagogy",
           "definition": "Academic studies in instructional theory, curriculum design, learning science, educational administration, and pedagogical research.",
           "seeds": [
@@ -2237,7 +2237,7 @@
           ]
         },
         {
-          "code": "12I",
+          "code": "13I",
           "name": "Environmental & Earth Sciences",
           "definition": "Scientific disciplines studying planetary systems, atmospheric dynamics, geological structures, oceanic processes, climatology, and macro environmental conservation.",
           "seeds": [
@@ -2254,7 +2254,7 @@
           ]
         },
         {
-          "code": "12J",
+          "code": "13J",
           "name": "Agricultural & Food Sciences",
           "definition": "Scientific and technical domains studying crop cultivation, soil management, agronomy, animal husbandry, and food production technology.",
           "seeds": [
@@ -2271,7 +2271,7 @@
           ]
         },
         {
-          "code": "12K",
+          "code": "13K",
           "name": "Communication & Journalism Studies",
           "definition": "Academic research studying mass communication, journalism ethics, media theory, rhetoric, public relations, and information dissemination.",
           "seeds": [
@@ -2288,9 +2288,9 @@
           ]
         },
         {
-          "code": "12L",
+          "code": "13L",
           "name": "Economic Concepts & Indicators",
-          "definition": "Macroeconomic phenomena, measurable financial indicators, labor market conditions, and economic cycle concepts — distinct from tradable financial instruments (ASSETS 4A) and the academic discipline of economics itself (FIELD 12E).",
+          "definition": "Macroeconomic phenomena, measurable financial indicators, labor market conditions, and economic cycle concepts — distinct from tradable financial instruments (ASSETS 5A) and the academic discipline of economics itself (FIELD 13E).",
           "seeds": [
             "inflation",
             "recession",
@@ -2307,12 +2307,12 @@
       ]
     },
     {
-      "id": 13,
+      "id": 14,
       "name": "Technology",
       "description": "Software engineering, digital systems, computing hardware, networks, artificial intelligence, digital assets, hobbyist electronics, and automated workflows",
       "codes": [
         {
-          "code": "13A",
+          "code": "14A",
           "name": "Software, Code & Frameworks",
           "definition": "Executable software instructions, source code, programmatic algorithms, codebases, and computational logic frameworks.",
           "seeds": [
@@ -2329,7 +2329,7 @@
           ]
         },
         {
-          "code": "13B",
+          "code": "14B",
           "name": "Consumer Electronics & Personal Computing",
           "definition": "Physical consumer electronics, personal computing devices, hardware specs, peripherals, operating systems, and consumer gadget tech.",
           "seeds": [
@@ -2346,7 +2346,7 @@
           ]
         },
         {
-          "code": "13C",
+          "code": "14C",
           "name": "Artificial Intelligence & Autonomous Systems",
           "definition": "Machine learning models, artificial intelligence architectures, autonomous agents, neural networks, and robotic intelligence.",
           "seeds": [
@@ -2363,7 +2363,7 @@
           ]
         },
         {
-          "code": "13D",
+          "code": "14D",
           "name": "Infrastructure, Cloud & Cybersecurity",
           "definition": "Cloud computing infrastructure, network architecture, database systems, cybersecurity protocols, and server administration.",
           "seeds": [
@@ -2380,7 +2380,7 @@
           ]
         },
         {
-          "code": "13E",
+          "code": "14E",
           "name": "Hardware, Microelectronics & Robotics",
           "definition": "Physical circuit architecture, microprocessors, embedded systems, custom silicon, sensor hardware, autonomous robotics, automated drones, and robotic mechanics.",
           "seeds": [
@@ -2397,7 +2397,7 @@
           ]
         },
         {
-          "code": "13F",
+          "code": "14F",
           "name": "Web, Mobile & Platform Engineering",
           "definition": "Frontend and backend web architectures, mobile application frameworks, API integrations, and developer ecosystem platforms.",
           "seeds": [
@@ -2414,7 +2414,7 @@
           ]
         },
         {
-          "code": "13G",
+          "code": "14G",
           "name": "Digital Assets",
           "definition": "Blockchain-based digital assets and their technical building blocks: tokens, wallets, ledgers and smart contracts.",
           "seeds": [
@@ -2431,7 +2431,7 @@
           ]
         },
         {
-          "code": "13H",
+          "code": "14H",
           "name": "Hobbyist Technology",
           "definition": "DIY electronics tinkering, custom PC building, hardware modding, circuit tinkering, and maker tech projects.",
           "seeds": [
@@ -2448,7 +2448,7 @@
           ]
         },
         {
-          "code": "13I",
+          "code": "14I",
           "name": "Systemic Workflows & Digital Operations",
           "definition": "Automated system routines, data pipelines, operational triggers, webhooks, and digital workflow execution steps.",
           "seeds": [
@@ -2467,12 +2467,12 @@
       ]
     },
     {
-      "id": 14,
+      "id": 15,
       "name": "Feeling",
       "description": "Emotional states and felt experience. The feelings people seek, remember, avoid and attach to their interests. A feeling code combines with any other code.",
       "codes": [
         {
-          "code": "14A",
+          "code": "15A",
           "name": "Joy & Delight",
           "definition": "Positive, energized feelings of happiness, pleasure, amusement and excitement.",
           "seeds": [
@@ -2489,7 +2489,7 @@
           ]
         },
         {
-          "code": "14B",
+          "code": "15B",
           "name": "Love & Connection",
           "definition": "Feelings of attachment, affection and closeness toward people, places, animals or things.",
           "seeds": [
@@ -2506,7 +2506,7 @@
           ]
         },
         {
-          "code": "14C",
+          "code": "15C",
           "name": "Awe & Wonder",
           "definition": "Feelings of wonder, fascination and reverence before something vast, beautiful or unexplained.",
           "seeds": [
@@ -2523,9 +2523,9 @@
           ]
         },
         {
-          "code": "14D",
+          "code": "15D",
           "name": "Nostalgia & Longing",
-          "definition": "Bittersweet feelings directed at the past or at something absent, such as nostalgia, homesickness and yearning. The periods and memories themselves are in 7F.",
+          "definition": "Bittersweet feelings directed at the past or at something absent, such as nostalgia, homesickness and yearning. The periods and memories themselves are in 8F.",
           "seeds": [
             "nostalgia",
             "longing",
@@ -2540,7 +2540,7 @@
           ]
         },
         {
-          "code": "14E",
+          "code": "15E",
           "name": "Sadness & Grief",
           "definition": "Feelings of loss, sorrow and disappointment, from passing melancholy to deep grief.",
           "seeds": [
@@ -2557,7 +2557,7 @@
           ]
         },
         {
-          "code": "14F",
+          "code": "15F",
           "name": "Fear, Anxiety & Suspense",
           "definition": "Feelings of threat and uncertainty, from mild unease to terror, including the pleasurable suspense people seek in stories and games.",
           "seeds": [
@@ -2574,7 +2574,7 @@
           ]
         },
         {
-          "code": "14G",
+          "code": "15G",
           "name": "Anger & Frustration",
           "definition": "Feelings of anger, irritation and moral outrage at people, events or conditions.",
           "seeds": [
@@ -2591,7 +2591,7 @@
           ]
         },
         {
-          "code": "14H",
+          "code": "15H",
           "name": "Calm & Comfort",
           "definition": "Settled, low-arousal feelings of calm, safety, ease and contentment.",
           "seeds": [
@@ -2608,7 +2608,7 @@
           ]
         },
         {
-          "code": "14I",
+          "code": "15I",
           "name": "Bodily & Somatic Sensation",
           "definition": "Emotion felt as physical sensation in the body, such as chills, butterflies and tension.",
           "seeds": [

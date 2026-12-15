@@ -4,6 +4,16 @@ All notable changes to Human Taxonomy are listed here. Versions follow semantic 
 a **major** version may only add or clarify (codes are never removed), a **minor** version adds codes,
 and a **patch** fixes seeds and definitions.
 
+## 1.0.0-rc.4 (2026-12-14)
+
+### Changed: codes renumbered (one-time, before 1.0)
+- **Social is now category 2.** 15A–15F became 2A–2F.
+- Categories 2–14 each moved up one number: Brand 2→3, Media 3→4, Assets 4→5, Matter 5→6, Nature 6→7, Era 7→8, Theory 8→9, Persona 9→10, Event 10→11, Pursuit 11→12, Field 12→13, Technology 13→14, Feeling 14→15. Letters did not change, so 11D became 12D, 2K became 3K, and so on.
+- The complete map from every rc.3 code to its rc.4 code is in `data/migrations/1.0.0-rc.4.yml`.
+- Reserved gaps follow the new numbers: 4F, 9D, 10P, 12R.
+
+From 1.0.0 on, codes are never renumbered.
+
 ## 1.0.0-rc.3 (2026-12-14)
 
 ### Changed (same release)

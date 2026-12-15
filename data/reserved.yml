@@ -2,11 +2,11 @@
 # if a code is retired, it moves here with a note, so its meaning is never given to anything else.
 policy: Codes are never renumbered or reused. A reserved code is never assigned a different meaning.
 reserved:
-- code: 8D
-  note: "Somatic, Emotional & Felt States. Retired in 1.0.0-rc.2; its scope moved to category 14 Feeling (14A to 14I)."
-- code: 3F
-  note: "Digital & Emerging Media. Retired in 1.0.0-rc.3; moved to 15D Shows, Channels & Podcasts."
-- code: 9P
-  note: "Online Creators & Influencers. Retired in 1.0.0-rc.3; moved to 15B Creators & Influencers."
-- code: 11R
-  note: "Content Creation. Retired in 1.0.0-rc.3; moved to 15C Content Creation."
+- code: 4F
+  note: "Formerly Digital & Emerging Media; moved to 2D Shows, Channels & Podcasts."
+- code: 9D
+  note: "Formerly Somatic, Emotional & Felt States; moved to category 15 Feeling."
+- code: 10P
+  note: "Formerly Online Creators & Influencers; moved to 2B Creators & Influencers."
+- code: 12R
+  note: "Formerly Content Creation; moved to 2C Content Creation."

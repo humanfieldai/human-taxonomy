@@ -1,96 +1,96 @@
-# Human Taxonomy · category 2: Brand
+# Human Taxonomy · category 3: Brand
 # Source of truth. Edit here, then run: python scripts/build.py
-id: 2
+id: 3
 name: Brand
 description: Commercial brand identities, corporate entities, publishing houses, broadcasting networks,
   tech marques, consumer platforms, entertainment titans, cosmetics houses, home goods labels, baby brands,
   and sports/fitness organizations
 codes:
-- code: 2A
+- code: 3A
   name: Fashion, Jewelry & Luxury Brands
   definition: Commercial fashion apparel, footwear, luxury couture houses, fine jewelry brands, luxury
     timepiece manufacturers, and designer accessory marques as corporate brand entities.
   seeds: [chanel, gucci, rolex, cartier, louis vuitton, fashion label, couture, luxury house, designer
       brand, watchmaker]
-- code: 2B
+- code: 3B
   name: Retail & E-commerce Brands
   definition: Department stores, big-box retailers, online marketplaces, direct-to-consumer brands and
     e-commerce platforms as corporate brand entities.
   seeds: [amazon, target, costco, etsy, shopify, ebay, department store, online marketplace, big-box retailer,
     dtc brand]
-- code: 2C
+- code: 3C
   name: Automotive & Transport
   definition: Vehicle manufacturers, automotive marques, aerospace companies, and personal mobility brand
     entities.
   seeds: [toyota, bmw, tesla, ferrari, boeing, automotive, car manufacturer, aerospace, supercar, automaker]
-- code: 2D
+- code: 3D
   name: Corporate & Business
   definition: General enterprise entities, parent conglomerates, holding companies, B2B firms, financial
     institutions, and general corporate enterprise marks.
   seeds: [berkshire hathaway, jpmorgan, walmart, general electric, ibm, conglomerate, holding company,
     retailer, enterprise, corporation]
-- code: 2E
+- code: 3E
   name: Sports, Fitness & Athletic Brands
   definition: Professional sports franchises, competitive athletic leagues, sport-governing bodies, fitness-tech
     platforms, workout equipment brands, and activewear/lifestyle marks as corporate brand entities.
   seeds: [nike, adidas, peloton, under armour, wwe, sports franchise, fitness brand, athletic brand, sports
       league, gym brand]
-- code: 2F
+- code: 3F
   name: Financial Services & Fintech Brands
   definition: Banks, card networks, payment processors, insurers, brokerages and fintech apps as consumer-facing
     brand entities.
   seeds: [visa, paypal, stripe, chase, american express, robinhood, fintech app, payment network, neobank,
     insurance brand]
-- code: 2G
+- code: 3G
   name: Health, Pharma & Wellness Brands
   definition: Pharmaceutical companies, pharmacy chains, health insurers, medical device makers and consumer
     wellness brands as corporate brand entities.
   seeds: [pfizer, johnson & johnson, cvs, walgreens, oura, hims, pharma company, pharmacy chain, wellness
       brand, medical device maker]
-- code: 2H
+- code: 3H
   name: Travel
   definition: Commercial travel operators, hospitality chains, airlines, cruise lines, and lodging service
     brand entities.
   seeds: [marriott, delta, hilton, royal caribbean, airbnb, airline brand, hotel chain, cruise line, travel
       brand, lodging company]
-- code: 2I
+- code: 3I
   name: Food & Restaurants
   definition: Commercial dining franchises, restaurant chains, packaged food brands, beverage makers,
     and consumer food producers.
   seeds: [mcdonalds, starbucks, coca-cola, kraft, budweiser, restaurant chain, beverage brand, fast food,
     food brand, brewery brand]
-- code: 2J
+- code: 3J
   name: Media & Broadcasting
   definition: Television networks, news broadcasters, streaming platforms, cable channels, podcast networks,
     and publishing houses as commercial brand entities.
   seeds: [cnn, bbc, disney, netflix, iheartradio, tv network, streaming platform, media brand, broadcast
       network, publishing house]
-- code: 2K
+- code: 3K
   name: Technology, Electronics & Digital Platforms
   definition: Commercial consumer electronics marques, computing hardware manufacturers, semiconductor
     firms, web platforms, and digital tech enterprises as corporate brand entities.
   seeds: [apple, samsung, google, meta, microsoft, tech brand, electronics company, software company, web
       platform, device maker]
-- code: 2L
+- code: 3L
   name: Experiential & Entertainment Brands
   definition: Commercial entertainment powerhouses, narrative IP houses, theme-park resort brands, animation
     studios, toy brands, and experiential leisure marks as brand entities.
   seeds: [disneyland, universal studios, lego, hasbro, six flags, entertainment brand, theme park brand,
     toy brand, animation studio, studio brand]
-- code: 2M
+- code: 3M
   name: Beauty, Cosmetics & Personal Care Brands
   definition: Commercial cosmetic brands, skincare houses, fragrance marques, beauty retailers, personal
     grooming companies, and hair-care brands as corporate brand entities.
   seeds: [glossier, sephora, loreal, maybelline, dove, cosmetics brand, skincare label, beauty retailer,
     fragrance house, personal care brand]
-- code: 2N
+- code: 3N
   name: Home Goods & Housewares Brands
   definition: Commercial home goods manufacturers, cookware labels, bedding and mattress brands, drinkware
     makers, home appliance marques, interior decor companies, and domestic lifestyle product enterprises
     as corporate brand entities.
   seeds: [ikea, williams sonoma, casper, yeti, kitchenaid, cookware brand, bedding brand, home goods label,
     mattress brand, kitchenware company]
-- code: 2O
+- code: 3O
   name: Baby, Kids & Parenting Brands
   definition: Commercial infant product manufacturers, baby food companies, nursery gear brands, developmental
     toy makers, children's apparel/gear marks, and pediatric care brands as corporate brand entities.

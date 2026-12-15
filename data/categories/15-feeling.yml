@@ -1,49 +1,49 @@
-# Human Taxonomy · category 14: Feeling
+# Human Taxonomy · category 15: Feeling
 # Source of truth. Edit here, then run: python scripts/build.py
-id: 14
+id: 15
 name: Feeling
 description: Emotional states and felt experience. The feelings people seek, remember, avoid and attach
   to their interests. A feeling code combines with any other code.
 codes:
-- code: 14A
+- code: 15A
   name: Joy & Delight
   definition: Positive, energized feelings of happiness, pleasure, amusement and excitement.
   seeds: [joy, delight, happiness, amusement, elation, excitement, euphoria, glee, laughter, exhilaration]
-- code: 14B
+- code: 15B
   name: Love & Connection
   definition: Feelings of attachment, affection and closeness toward people, places, animals or things.
   seeds: [love, affection, tenderness, belonging, intimacy, compassion, devotion, warmth, adoration, friendship]
-- code: 14C
+- code: 15C
   name: Awe & Wonder
   definition: Feelings of wonder, fascination and reverence before something vast, beautiful or unexplained.
   seeds: [awe, wonder, amazement, fascination, curiosity, reverence, sublime, transcendence, inspiration,
     astonishment]
-- code: 14D
+- code: 15D
   name: Nostalgia & Longing
   definition: Bittersweet feelings directed at the past or at something absent, such as nostalgia, homesickness
-    and yearning. The periods and memories themselves are in 7F.
+    and yearning. The periods and memories themselves are in 8F.
   seeds: [nostalgia, longing, wistfulness, homesickness, saudade, bittersweet, sentimentality, missing someone,
     yearning, poignancy]
-- code: 14E
+- code: 15E
   name: Sadness & Grief
   definition: Feelings of loss, sorrow and disappointment, from passing melancholy to deep grief.
   seeds: [sadness, grief, sorrow, melancholy, heartbreak, loneliness, despair, mourning, regret, disappointment]
-- code: 14F
+- code: 15F
   name: Fear, Anxiety & Suspense
   definition: Feelings of threat and uncertainty, from mild unease to terror, including the pleasurable
     suspense people seek in stories and games.
   seeds: [fear, anxiety, dread, suspense, unease, worry, panic, nervousness, apprehension, terror]
-- code: 14G
+- code: 15G
   name: Anger & Frustration
   definition: Feelings of anger, irritation and moral outrage at people, events or conditions.
   seeds: [anger, frustration, resentment, indignation, irritation, outrage, rage, bitterness, annoyance,
     contempt]
-- code: 14H
+- code: 15H
   name: Calm & Comfort
   definition: Settled, low-arousal feelings of calm, safety, ease and contentment.
   seeds: [calm, comfort, serenity, contentment, relief, coziness, tranquility, peace of mind, ease, feeling
       safe]
-- code: 14I
+- code: 15I
   name: Bodily & Somatic Sensation
   definition: Emotion felt as physical sensation in the body, such as chills, butterflies and tension.
   seeds: [somatic, sensation, ache, chills, butterflies, goosebumps, muscle tension, tingling, racing heart,

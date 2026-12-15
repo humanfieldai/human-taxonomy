@@ -1,46 +1,46 @@
-# Human Taxonomy · category 7: Era
+# Human Taxonomy · category 8: Era
 # Source of truth. Edit here, then run: python scripts/build.py
-id: 7
+id: 8
 name: Era
 description: Historical periods, design movements, technological movements, subcultures, and time triggers
 codes:
-- code: 7A
+- code: 8A
   name: Design & Aesthetic Movements
   definition: Historic design styles, artistic periods, architectural aesthetics, and visual movement
     conventions.
   seeds: [art deco, bauhaus, deconstructivism, minimalism, gothic, baroque, modernist, brutalist, vintage,
     retro]
-- code: 7B
+- code: 8B
   name: Historical Periods
   definition: Human historical epochs, centuries, civilizational eras, political dynasties, and defined
     historical time periods.
   seeds: [renaissance, victorian, bronze age, civilization, medieval, antiquity, century, dynasty, era,
     empire]
-- code: 7C
+- code: 8C
   name: Geologic & Cosmological Time
   definition: Prehistoric earth epochs, geologic time strata, cosmological ages, and deep planetary evolutionary
     timeframes.
   seeds: [jurassic, ice age, epoch, geological, pleistocene, cambrian, millennium, fossil, cretaceous,
     prehistoric]
-- code: 7D
+- code: 8D
   name: Speculative & Sci-Fi Timelines
   definition: Fictional timelines, futuristic sci-fi horizons, mythic lore periods, and speculative world-building
     time settings.
   seeds: [sci-fi, fantasy, lore, speculative, cyberpunk, dystopian, timeline, mythology, fictional cosmos,
     steampunk]
-- code: 7E
+- code: 8E
   name: Subcultures
   definition: Digital-native micro-trends, viral online aesthetic waves, offline subcultural tribes, affinity
     cliques, and fandom communities.
   seeds: [subculture, micro aesthetic, viral, fandom, punk culture, sneakerhead, goth subculture, clique,
     skate culture, hypebeast]
-- code: 7F
+- code: 8F
   name: Experiential & Psychological Time Triggers
   definition: Human life-stage milestones, generational memories, psychological retrospective anchors,
     and personal experiential time horizons.
   seeds: [reminiscence, childhood, milestone, chapter, youth, adulthood, memory, generation, anniversary,
     midlife]
-- code: 7G
+- code: 8G
   name: Technological & Socioeconomic Movements
   definition: Civilizational movements defined by major technological transformations, industrial revolutions,
     economic paradigm shifts, and global infrastructural leaps.

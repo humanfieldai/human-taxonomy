@@ -29,7 +29,7 @@ The same checks run automatically on every pull request.
 ## Rules the build enforces
 
 - **Codes are permanent.** Never remove, renumber or repurpose a published code. To retire one, remove it from its category and add it to `data/reserved.yml` with a note saying where its meaning went. The number is never reused.
-- A code's number matches its category: `11X` lives in category 11.
+- A code's number matches its category: `12X` lives in category 12.
 - New codes take the next free letter in their category.
 - Every code has a name, a definition and exactly **ten** seeds.
 - Seeds are lowercase and unique across the whole taxonomy.
@@ -37,5 +37,5 @@ The same checks run automatically on every pull request.
 ## Guidelines
 
 - **Code the role the thing plays.** A company is a Brand, a person is a Persona, an activity is a Pursuit, a creative work is Media.
-- **Definitions say what is in, and when helpful, what is out.** For example: "as distinct from pet care (11S)".
+- **Definitions say what is in, and when helpful, what is out.** For example: "as distinct from pet care (12S)".
 - **Seeds mix instances and concepts:** a few well-known examples (tokyo) and a few general terms (destination). Prefer widely recognized terms, and examples from outside the US and Europe are welcome.

@@ -4,144 +4,144 @@
 1D	Place > Borders & Territories
 1E	Place > Cosmos & Astronomy
 1F	Place > Cultural & Civic Venues
-2A	Brand > Fashion, Jewelry & Luxury Brands
-2B	Brand > Retail & E-commerce Brands
-2C	Brand > Automotive & Transport
-2D	Brand > Corporate & Business
-2E	Brand > Sports, Fitness & Athletic Brands
-2F	Brand > Financial Services & Fintech Brands
-2G	Brand > Health, Pharma & Wellness Brands
-2H	Brand > Travel
-2I	Brand > Food & Restaurants
-2J	Brand > Media & Broadcasting
-2K	Brand > Technology, Electronics & Digital Platforms
-2L	Brand > Experiential & Entertainment Brands
-2M	Brand > Beauty, Cosmetics & Personal Care Brands
-2N	Brand > Home Goods & Housewares Brands
-2O	Brand > Baby, Kids & Parenting Brands
-3A	Media > Literary & Published Works
-3B	Media > Film & Television
-3C	Media > Music
-3D	Media > Visual Art & Photography
-3E	Media > Video Games & Interactive
-3G	Media > Folklore, Myths & Urban Legends
-15A	Social > Social Platforms & Networks
-15B	Social > Creators & Influencers
-15C	Social > Content Creation
-15D	Social > Shows, Channels & Podcasts
-15E	Social > Online Communities & Social Use
-15F	Social > Memes, Trends & Virality
-4A	Assets > Finance & Equities
-4B	Assets > Real Estate & Property
-4C	Assets > Commodities & Physical Assets
-4D	Assets > Alternative & Digital Holdings
-4E	Assets > Intellectual & Intangible Property
-4F	Assets > Luxury & Collectible Assets
-5A	Matter > Raw Earth Materials & Ores
-5B	Matter > Organic Substances & Biomass
-5C	Matter > Base Chemical Elements & Compounds
-5D	Matter > High-Performance & Engineered Materials
-5E	Matter > Non-Solid States & Atmospheric Phenomena
-5F	Matter > Micro-Mass, Cellular & Quantum Particles
-5G	Matter > Foods, Dishes & Ingredients
-6A	Nature > Animals & Wildlife
-6B	Nature > Plants & Trees
-6C	Nature > Fungi & Microorganisms
-7A	Era > Design & Aesthetic Movements
-7B	Era > Historical Periods
-7C	Era > Geologic & Cosmological Time
-7D	Era > Speculative & Sci-Fi Timelines
-7E	Era > Subcultures
-7F	Era > Experiential & Psychological Time Triggers
-7G	Era > Technological & Socioeconomic Movements
-8A	Theory > Philosophies & Ideologies
-8B	Theory > Legal & Law
-8C	Theory > Taxonomy & Classification
-8E	Theory > Notation & Symbolic Codes
-8F	Theory > Aesthetics & Critical Theory
-8G	Theory > Vernacular, Slang & Idioms
-8H	Theory > Languages & Dialects
-9A	Persona > High-Skilled Professions
-9B	Persona > Narrative & Character Archetypes
-9C	Persona > Curators & Culture
-9D	Persona > Visual Artists & Designers
-9E	Persona > Journalists & Commentators
-9F	Persona > Entertainment & Performing Figures
-9G	Persona > Music & Recording Artists
-9H	Persona > Athletes & Sports
-9I	Persona > Business, Tech & Innovation Figures
-9J	Persona > Political Figures
-9K	Persona > Activists & Advocacy
-9L	Persona > Explorers & Adventurers
-9M	Persona > Military & Public Service Figures
-9N	Persona > Scientific & Academic Figures
-9O	Persona > Religious & Spiritual Figures
-9Q	Persona > Authors & Literary Figures
-9R	Persona > Models & Fashion Personalities
-10A	Event > Scheduled Experiences & Shows
-10B	Event > Gatherings & Celebrations
-10C	Event > Operations & Mobilizations
-10D	Event > Sporting Events & Competitions
-10E	Event > Natural & Geological Events
-10F	Event > Human-Caused Disasters & Pandemics
-10G	Event > Geopolitical Conflicts, Wars & Revolutions
-11A	Pursuit > Competitive Sports & Athletics
-11B	Pursuit > Informal Recreational Activities
-11C	Pursuit > Crafts, Maker & Materials
-11D	Pursuit > Culinary & Beverage
-11E	Pursuit > Devotional, Spiritual & Meditative Practices
-11F	Pursuit > Performing Arts & Instrumentation
-11G	Pursuit > Collecting
-11H	Pursuit > Gardening
-11I	Pursuit > Board, Card & Strategy Games
-11J	Pursuit > Media Appreciation
-11K	Pursuit > Learning & Languages
-11L	Pursuit > Music Fan
-11M	Pursuit > Video Gamer
-11N	Pursuit > Writing
-11O	Pursuit > Beauty & Personal Care
-11P	Pursuit > Family, Parenting & Relationships
-11Q	Pursuit > Personal Finance
-11S	Pursuit > Pets & Animal Care
-11T	Pursuit > Fitness & Training
-11U	Pursuit > Travel & Exploration
-11V	Pursuit > Fashion & Personal Style
-11W	Pursuit > Outdoor Adventure & Extreme Sports
-11X	Pursuit > Fishing, Hunting & Foraging
-11Y	Pursuit > Puzzles, Trivia & Brain Games
-11Z	Pursuit > Nature Observation
-11AA	Pursuit > Photography & Visual Art Practice
-11BB	Pursuit > Cars & Motoring
-11CC	Pursuit > Home & Renovations
-11DD	Pursuit > Volunteering & Community
-11EE	Pursuit > Biological & Botanical Health Practices
-12A	Field > Natural, Physical & Life Sciences
-12B	Field > Cognitive & Behavioral Sciences
-12C	Field > Formal, Mathematical & Systems Sciences
-12D	Field > Humanities & Cultural Studies
-12E	Field > Applied & Professional Fields
-12F	Field > History & Military Studies
-12G	Field > Governance, Policy & Agencies
-12H	Field > Education & Pedagogy
-12I	Field > Environmental & Earth Sciences
-12J	Field > Agricultural & Food Sciences
-12K	Field > Communication & Journalism Studies
-12L	Field > Economic Concepts & Indicators
-13A	Technology > Software, Code & Frameworks
-13B	Technology > Consumer Electronics & Personal Computing
-13C	Technology > Artificial Intelligence & Autonomous Systems
-13D	Technology > Infrastructure, Cloud & Cybersecurity
-13E	Technology > Hardware, Microelectronics & Robotics
-13F	Technology > Web, Mobile & Platform Engineering
-13G	Technology > Digital Assets
-13H	Technology > Hobbyist Technology
-13I	Technology > Systemic Workflows & Digital Operations
-14A	Feeling > Joy & Delight
-14B	Feeling > Love & Connection
-14C	Feeling > Awe & Wonder
-14D	Feeling > Nostalgia & Longing
-14E	Feeling > Sadness & Grief
-14F	Feeling > Fear, Anxiety & Suspense
-14G	Feeling > Anger & Frustration
-14H	Feeling > Calm & Comfort
-14I	Feeling > Bodily & Somatic Sensation
+2A	Social > Social Platforms & Networks
+2B	Social > Creators & Influencers
+2C	Social > Content Creation
+2D	Social > Shows, Channels & Podcasts
+2E	Social > Online Communities & Social Use
+2F	Social > Memes, Trends & Virality
+3A	Brand > Fashion, Jewelry & Luxury Brands
+3B	Brand > Retail & E-commerce Brands
+3C	Brand > Automotive & Transport
+3D	Brand > Corporate & Business
+3E	Brand > Sports, Fitness & Athletic Brands
+3F	Brand > Financial Services & Fintech Brands
+3G	Brand > Health, Pharma & Wellness Brands
+3H	Brand > Travel
+3I	Brand > Food & Restaurants
+3J	Brand > Media & Broadcasting
+3K	Brand > Technology, Electronics & Digital Platforms
+3L	Brand > Experiential & Entertainment Brands
+3M	Brand > Beauty, Cosmetics & Personal Care Brands
+3N	Brand > Home Goods & Housewares Brands
+3O	Brand > Baby, Kids & Parenting Brands
+4A	Media > Literary & Published Works
+4B	Media > Film & Television
+4C	Media > Music
+4D	Media > Visual Art & Photography
+4E	Media > Video Games & Interactive
+4G	Media > Folklore, Myths & Urban Legends
+5A	Assets > Finance & Equities
+5B	Assets > Real Estate & Property
+5C	Assets > Commodities & Physical Assets
+5D	Assets > Alternative & Digital Holdings
+5E	Assets > Intellectual & Intangible Property
+5F	Assets > Luxury & Collectible Assets
+6A	Matter > Raw Earth Materials & Ores
+6B	Matter > Organic Substances & Biomass
+6C	Matter > Base Chemical Elements & Compounds
+6D	Matter > High-Performance & Engineered Materials
+6E	Matter > Non-Solid States & Atmospheric Phenomena
+6F	Matter > Micro-Mass, Cellular & Quantum Particles
+6G	Matter > Foods, Dishes & Ingredients
+7A	Nature > Animals & Wildlife
+7B	Nature > Plants & Trees
+7C	Nature > Fungi & Microorganisms
+8A	Era > Design & Aesthetic Movements
+8B	Era > Historical Periods
+8C	Era > Geologic & Cosmological Time
+8D	Era > Speculative & Sci-Fi Timelines
+8E	Era > Subcultures
+8F	Era > Experiential & Psychological Time Triggers
+8G	Era > Technological & Socioeconomic Movements
+9A	Theory > Philosophies & Ideologies
+9B	Theory > Legal & Law
+9C	Theory > Taxonomy & Classification
+9E	Theory > Notation & Symbolic Codes
+9F	Theory > Aesthetics & Critical Theory
+9G	Theory > Vernacular, Slang & Idioms
+9H	Theory > Languages & Dialects
+10A	Persona > High-Skilled Professions
+10B	Persona > Narrative & Character Archetypes
+10C	Persona > Curators & Culture
+10D	Persona > Visual Artists & Designers
+10E	Persona > Journalists & Commentators
+10F	Persona > Entertainment & Performing Figures
+10G	Persona > Music & Recording Artists
+10H	Persona > Athletes & Sports
+10I	Persona > Business, Tech & Innovation Figures
+10J	Persona > Political Figures
+10K	Persona > Activists & Advocacy
+10L	Persona > Explorers & Adventurers
+10M	Persona > Military & Public Service Figures
+10N	Persona > Scientific & Academic Figures
+10O	Persona > Religious & Spiritual Figures
+10Q	Persona > Authors & Literary Figures
+10R	Persona > Models & Fashion Personalities
+11A	Event > Scheduled Experiences & Shows
+11B	Event > Gatherings & Celebrations
+11C	Event > Operations & Mobilizations
+11D	Event > Sporting Events & Competitions
+11E	Event > Natural & Geological Events
+11F	Event > Human-Caused Disasters & Pandemics
+11G	Event > Geopolitical Conflicts, Wars & Revolutions
+12A	Pursuit > Competitive Sports & Athletics
+12B	Pursuit > Informal Recreational Activities
+12C	Pursuit > Crafts, Maker & Materials
+12D	Pursuit > Culinary & Beverage
+12E	Pursuit > Devotional, Spiritual & Meditative Practices
+12F	Pursuit > Performing Arts & Instrumentation
+12G	Pursuit > Collecting
+12H	Pursuit > Gardening
+12I	Pursuit > Board, Card & Strategy Games
+12J	Pursuit > Media Appreciation
+12K	Pursuit > Learning & Languages
+12L	Pursuit > Music Fan
+12M	Pursuit > Video Gamer
+12N	Pursuit > Writing
+12O	Pursuit > Beauty & Personal Care
+12P	Pursuit > Family, Parenting & Relationships
+12Q	Pursuit > Personal Finance
+12S	Pursuit > Pets & Animal Care
+12T	Pursuit > Fitness & Training
+12U	Pursuit > Travel & Exploration
+12V	Pursuit > Fashion & Personal Style
+12W	Pursuit > Outdoor Adventure & Extreme Sports
+12X	Pursuit > Fishing, Hunting & Foraging
+12Y	Pursuit > Puzzles, Trivia & Brain Games
+12Z	Pursuit > Nature Observation
+12AA	Pursuit > Photography & Visual Art Practice
+12BB	Pursuit > Cars & Motoring
+12CC	Pursuit > Home & Renovations
+12DD	Pursuit > Volunteering & Community
+12EE	Pursuit > Biological & Botanical Health Practices
+13A	Field > Natural, Physical & Life Sciences
+13B	Field > Cognitive & Behavioral Sciences
+13C	Field > Formal, Mathematical & Systems Sciences
+13D	Field > Humanities & Cultural Studies
+13E	Field > Applied & Professional Fields
+13F	Field > History & Military Studies
+13G	Field > Governance, Policy & Agencies
+13H	Field > Education & Pedagogy
+13I	Field > Environmental & Earth Sciences
+13J	Field > Agricultural & Food Sciences
+13K	Field > Communication & Journalism Studies
+13L	Field > Economic Concepts & Indicators
+14A	Technology > Software, Code & Frameworks
+14B	Technology > Consumer Electronics & Personal Computing
+14C	Technology > Artificial Intelligence & Autonomous Systems
+14D	Technology > Infrastructure, Cloud & Cybersecurity
+14E	Technology > Hardware, Microelectronics & Robotics
+14F	Technology > Web, Mobile & Platform Engineering
+14G	Technology > Digital Assets
+14H	Technology > Hobbyist Technology
+14I	Technology > Systemic Workflows & Digital Operations
+15A	Feeling > Joy & Delight
+15B	Feeling > Love & Connection
+15C	Feeling > Awe & Wonder
+15D	Feeling > Nostalgia & Longing
+15E	Feeling > Sadness & Grief
+15F	Feeling > Fear, Anxiety & Suspense
+15G	Feeling > Anger & Frustration
+15H	Feeling > Calm & Comfort
+15I	Feeling > Bodily & Somatic Sensation
