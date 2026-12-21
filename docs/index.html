@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Human Taxonomy Explorer · Humanfield</title>
-<meta name="description" content="Browse every category, code and seed term in Human Taxonomy, an open classification of human interest for AI systems.">
+<meta name="description" content="Browse every category, class ID and seed term in Human Taxonomy, an open classification of human interest for AI systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=Geist+Mono&display=swap" rel="stylesheet">
 <style>
@@ -57,7 +57,7 @@
   <h1>Human Taxonomy</h1>
   <p class="sub" id="meta">An open classification of human interest for AI systems.</p>
   <div class="bar">
-    <input id="q" type="search" placeholder="Search codes, names, definitions or seeds… try “sourdough” or “12D”" autofocus>
+    <input id="q" type="search" placeholder="Search class IDs, names, definitions or seeds… try “sourdough” or “12D”" autofocus>
     <div class="count" id="count"></div>
   </div>
   <div class="layout">
@@ -65,7 +65,7 @@
     <section id="list"></section>
   </div>
 </main>
-<footer>Data CC BY 4.0 · Code MIT · Codes are permanent and never renumbered.</footer>
+<footer>Data CC BY 4.0 · Code MIT · Class IDs are permanent and never renumbered.</footer>
 <script>
 const SOURCES = ["../dist/en/taxonomy.json", "taxonomy.json",
   "https://raw.githubusercontent.com/humanfieldai/human-taxonomy/main/dist/en/taxonomy.json"];
@@ -97,12 +97,12 @@ function render() {
     if (!codes.length) continue;
     total += codes.length;
     html += `<div class="cat"><h2><b>${c.id}</b>${esc(c.name)}</h2><p>${esc(c.description || "")}</p>` +
-      codes.map(x => `<div class="code"><h3><code title="Copy code" data-c="${x.code}">${x.code}</code>${hl(x.name, q)}</h3>` +
+      codes.map(x => `<div class="code"><h3><code title="Copy class ID" data-c="${x.code}">${x.code}</code>${hl(x.name, q)}</h3>` +
         `<p>${hl(x.definition, q)}</p><div class="seeds">${x.seeds.map(s => `<span>${hl(s, q)}</span>`).join("")}</div></div>`).join("") +
       `</div>`;
   }
-  $("list").innerHTML = html || `<div class="empty">No codes match “${esc(q)}”. Missing something? <a href="https://github.com/humanfieldai/human-taxonomy/issues/new?template=propose-a-code.yml">Propose a code</a>.</div>`;
-  $("count").textContent = `${total} code${total === 1 ? "" : "s"}`;
+  $("list").innerHTML = html || `<div class="empty">No class IDs match “${esc(q)}”. Missing something? <a href="https://github.com/humanfieldai/human-taxonomy/issues/new?template=propose-a-code.yml">Propose a code</a>.</div>`;
+  $("count").textContent = `${total} class ID${total === 1 ? "" : "s"}`;
 }
 
 function renderCats() {
@@ -126,7 +126,7 @@ $("q").addEventListener("input", render);
 load().then(d => {
   TAX = d;
   const n = d.categories.reduce((s, c) => s + c.codes.length, 0);
-  $("meta").textContent = `v${d.version} · ${d.categories.length} categories · ${n} codes · ${n * 10} seed terms`;
+  $("meta").textContent = `v${d.version} · ${d.categories.length} categories · ${n} class IDs · ${n * 10} seed terms`;
   renderCats(); render();
 }).catch(e => { $("list").innerHTML = `<div class="empty">${esc(e.message)}</div>`; });
 </script>

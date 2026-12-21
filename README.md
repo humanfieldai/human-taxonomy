@@ -4,11 +4,11 @@
 
 Language models organize the world by probability. Search organizes it by popularity. Both treat the unusual mix of interests that makes a person who they are as noise. Human Taxonomy gives a model the structure it is missing: it tells the model what kind of thing someone means before it answers.
 
-- **15 categories · 147 codes · 1,470 seed terms**
+- **15 categories · 147 class IDs · 1,470 seed terms**
 - One JSON file, about 84 KB, small enough to put in a single LLM prompt
 - Data released under **CC BY 4.0**, code under **MIT**
 
-Browse every code at **[humanfield.ai](https://humanfield.ai)**.
+Browse every class ID at **[humanfield.ai](https://humanfield.ai)**.
 
 ---
 
@@ -16,15 +16,15 @@ Browse every code at **[humanfield.ai](https://humanfield.ai)**.
 
 **Integrators** build Human Taxonomy into apps, agents and pipelines. You want stable files that don't change under you: use [`dist/`](dist/en/).
 
-**Taxonomists** improve the taxonomy itself: new codes, better seeds, clearer definitions. You work with the source of truth in [`data/`](data/) and open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
+**Taxonomists** improve the taxonomy itself: new classes, better seeds, clearer definitions. You work with the source of truth in [`data/`](data/) and open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Get the data
 
 | File | Format | Use it for |
 |---|---|---|
-| [`dist/en/taxonomy.json`](dist/en/taxonomy.json) | Full taxonomy: categories, codes, definitions, seeds | Apps, LLM prompts, classifiers |
-| [`dist/en/codes.csv`](dist/en/codes.csv) | One row per code, seeds joined with `\|` | Spreadsheets, pandas, databases |
-| [`dist/en/taxonomy.txt`](dist/en/taxonomy.txt) | `code<TAB>Category > Name` | Quick lookups, grep |
+| [`dist/en/taxonomy.json`](dist/en/taxonomy.json) | Full taxonomy: categories, classes, definitions, seeds | Apps, LLM prompts, classifiers |
+| [`dist/en/codes.csv`](dist/en/codes.csv) | One row per class, seeds joined with `\|` | Spreadsheets, pandas, databases |
+| [`dist/en/taxonomy.txt`](dist/en/taxonomy.txt) | `class ID<TAB>Category > Name` | Quick lookups, grep |
 | [`dist/en/categories.txt`](dist/en/categories.txt) | `id<TAB>Category` | Top-level lists |
 
 ```bash
@@ -33,7 +33,7 @@ curl -O https://raw.githubusercontent.com/humanfieldai/human-taxonomy/main/dist/
 
 ## Categories
 
-| # | Category | Codes | What it covers |
+| # | Category | Classes | What it covers |
 |---|---|---|---|
 | 1 | Place | 6 | Cities, landscapes, architecture, territories, cosmos, civic venues |
 | 2 | Social | 6 | Platforms, creators, content creation, shows and podcasts, online communities, memes |
@@ -51,7 +51,9 @@ curl -O https://raw.githubusercontent.com/humanfieldai/human-taxonomy/main/dist/
 | 14 | Technology | 9 | Software, devices, AI, infrastructure, hardware, platforms, digital assets |
 | 15 | Feeling | 9 | Joy, love, awe, nostalgia, sadness, fear, anger, calm, bodily sensation |
 
-## The shape of a code
+## The shape of a class
+
+Each class has a permanent **class ID** (such as `15D`), stored in the `code` field.
 
 ```json
 {
@@ -64,9 +66,9 @@ curl -O https://raw.githubusercontent.com/humanfieldai/human-taxonomy/main/dist/
 
 | Field | Meaning |
 |---|---|
-| `code` | Permanent identifier, such as `12D` |
+| `code` | The class ID: a permanent identifier, such as `12D` |
 | `name` | Human-readable label |
-| `definition` | What belongs in the code, and often what doesn't |
+| `definition` | What belongs in the class, and often what doesn't |
 | `seeds` | Ten example terms. Examples, not an exhaustive list. |
 
 ## Quick start
@@ -98,30 +100,30 @@ by_code["12D"]["name"]  # "Culinary & Beverage"
 
 ```text
 Classify the query using Human Taxonomy v1.
-Return up to 3 codes, most specific first,
+Return up to 3 class IDs, most specific first,
 as JSON: [{"code": "...", "why": "..."}]
 
-Codes:
+Class IDs:
 {{taxonomy.json}}
 
 Query: "slow fermentation in cold cellars"
 ```
 
-**Compound discovery: pair two codes**
+**Compound discovery: pair two class IDs**
 
 ```text
 Using Human Taxonomy v1, resolve the concept "mushroom" through the
 intersection of 12D Culinary & Beverage and 7C Fungi & Microorganisms.
-Return 5 specific subtopics that belong to both codes at once.
+Return 5 specific subtopics that belong to both classes at once.
 ```
 
-## Choosing a code
+## Choosing a class ID
 
-Some subjects appear in more than one category. Sports, for example, has a brand code (3E), a persona code (10H), an event code (11D) and a pursuit code (12A). **Code the role the thing plays:** a company is a Brand, a person is a Persona, an activity someone does is a Pursuit, a creative work is Media.
+Some subjects appear in more than one category. Sports, for example, has a brand class (3E), a persona class (10H), an event class (11D) and a pursuit class (12A). **Classify by the role the thing plays:** a company is a Brand, a person is a Persona, an activity someone does is a Pursuit, a creative work is Media.
 
-**Feelings are a facet, not a topic.** A Feeling code (15) is meant to sit beside other codes: fishing, ice cream and Bach remembered from childhood is 12X + 12D + 4C + 15D. Use one when the feeling is part of what the person means.
+**Feelings are a facet, not a topic.** A Feeling class ID (15) is meant to sit beside other class IDs: fishing, ice cream and Bach remembered from childhood is 12X + 12D + 4C + 15D. Use one when the feeling is part of what the person means.
 
-**Social gets its own category.** Social platforms, creators, internet shows, content creation, online communities and memes all live in 2 Social, even though the same roles exist elsewhere. Code a YouTuber as 2B, not as a Persona, and TikTok-the-app as 2A (TikTok-the-company is 3K).
+**Social gets its own category.** Social platforms, creators, internet shows, content creation, online communities and memes all live in 2 Social, even though the same roles exist elsewhere. Classify a YouTuber as 2B, not as a Persona, and TikTok-the-app as 2A (TikTok-the-company is 3K).
 
 ## Responsible use
 
@@ -129,10 +131,10 @@ Category 14 classifies feelings that people express or ask about. Use it to unde
 
 ## Stability
 
-- Before 1.0, codes were renumbered once (rc.4, when Social became category 2). The full old-to-new map is in [`data/migrations/`](data/migrations/). From 1.0 on, codes never change.
+- Before 1.0, class IDs were renumbered once (rc.4, when Social became category 2). The full old-to-new map is in [`data/migrations/`](data/migrations/). From 1.0 on, class IDs never change.
 
-- **Codes are permanent.** A published code is never renumbered, removed or given a different meaning. The build fails if one disappears.
-- Retired codes move to [`data/reserved.yml`](data/reserved.yml) so their meaning is never reused.
+- **Class IDs are permanent.** A published class ID is never renumbered, removed or given a different meaning. The build fails if one disappears.
+- Retired class IDs move to [`data/reserved.yml`](data/reserved.yml) so their meaning is never reused.
 - Releases follow semantic versioning. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Repository layout
@@ -140,7 +142,7 @@ Category 14 classifies feelings that people express or ask about. Use it to unde
 ```
 data/
   categories/*.yml   source of truth, one file per category
-  reserved.yml       codes that must never be assigned
+  reserved.yml       class IDs that must never be assigned
   VERSION            current version
 dist/en/             generated files for integrators (don't edit by hand)
 scripts/build.py     validates data/ and writes dist/
