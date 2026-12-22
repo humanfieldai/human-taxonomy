@@ -124,7 +124,7 @@ def render(version, reserved, categories):
             "name": "Human Taxonomy",
             "version": version,
             "license": "CC-BY-4.0",
-            "homepage": "https://humanfield.ai",
+            "homepage": "https://insitu.media",
             "reserved": reserved,
             "categories": clean,
         },

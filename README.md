@@ -1,6 +1,6 @@
 # Human Taxonomy
 
-**An open, faceted classification of human interest for AI systems.** By [Humanfield](https://humanfield.ai).
+**An open, faceted classification of human interest for AI systems.** By [In Situ](https://insitu.media).
 
 Language models organize the world by probability. Search organizes it by popularity. Both treat the unusual mix of interests that makes a person who they are as noise. Human Taxonomy gives a model the structure it is missing: it tells the model what kind of thing someone means before it answers.
 
@@ -8,7 +8,7 @@ Language models organize the world by probability. Search organizes it by popula
 - One JSON file, about 84 KB, small enough to put in a single LLM prompt
 - Data released under **CC BY 4.0**, code under **MIT**
 
-Browse every class ID at **[humanfield.ai](https://humanfield.ai)**.
+Browse every class ID at **[insitu.media](https://insitu.media/#explorer)**.
 
 ---
 
@@ -154,4 +154,4 @@ docs/                the explorer, served by GitHub Pages
 
 Taxonomy data (`data/` and `dist/`) is released under [CC BY 4.0](LICENSE-DATA.md): use, share and adapt it, including commercially, with credit. Code (`scripts/`, `tests/`, `docs/`) is released under the [MIT License](LICENSE).
 
-Suggested credit: *Human Taxonomy by Humanfield (humanfield.ai), CC BY 4.0.*
+Suggested credit: *Human Taxonomy by In Situ (insitu.media), CC BY 4.0.*
