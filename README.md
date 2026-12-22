@@ -121,7 +121,7 @@ Return 5 specific subtopics that belong to both classes at once.
 
 Some subjects appear in more than one category. Sports, for example, has a brand class (3E), a persona class (10H), an event class (11D) and a pursuit class (12A). **Classify by the role the thing plays:** a company is a Brand, a person is a Persona, an activity someone does is a Pursuit, a creative work is Media.
 
-**Feelings are a facet, not a topic.** A Feeling class ID (15) is meant to sit beside other class IDs: fishing, ice cream and Bach remembered from childhood is 12X + 12D + 4C + 15D. Use one when the feeling is part of what the person means.
+**Feelings are a facet, not a topic.** A Feeling class ID (15) is meant to sit beside other class IDs: "gift ideas for my dad’s 70th, he still plays his old records every Sunday" is 11B + 8F + 4C + 15D. Use one when the feeling is part of what the person means.
 
 **Social gets its own category.** Social platforms, creators, internet shows, content creation, online communities and memes all live in 2 Social, even though the same roles exist elsewhere. Classify a YouTuber as 2B, not as a Persona, and TikTok-the-app as 2A (TikTok-the-company is 3K).
 
