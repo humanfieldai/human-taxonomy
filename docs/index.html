@@ -49,8 +49,8 @@
 <header>
   <a class="wm" href="https://humanfield.ai">Humanfield</a>
   <nav>
-    <a href="https://github.com/humanfieldai/human-taxonomy">GitHub</a>
-    <a href="https://raw.githubusercontent.com/humanfieldai/human-taxonomy/main/dist/en/taxonomy.json" download>Download JSON</a>
+    <a href="https://github.com/insitu-media/human-taxonomy">GitHub</a>
+    <a href="https://raw.githubusercontent.com/insitu-media/human-taxonomy/main/dist/en/taxonomy.json" download>Download JSON</a>
   </nav>
 </header>
 <main>
@@ -68,7 +68,7 @@
 <footer>Data CC BY 4.0 · Code MIT · Class IDs are permanent and never renumbered.</footer>
 <script>
 const SOURCES = ["../dist/en/taxonomy.json", "taxonomy.json",
-  "https://raw.githubusercontent.com/humanfieldai/human-taxonomy/main/dist/en/taxonomy.json"];
+  "https://raw.githubusercontent.com/insitu-media/human-taxonomy/main/dist/en/taxonomy.json"];
 let TAX = null, active = null;
 const $ = id => document.getElementById(id);
 const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -101,7 +101,7 @@ function render() {
         `<p>${hl(x.definition, q)}</p><div class="seeds">${x.seeds.map(s => `<span>${hl(s, q)}</span>`).join("")}</div></div>`).join("") +
       `</div>`;
   }
-  $("list").innerHTML = html || `<div class="empty">No class IDs match “${esc(q)}”. Missing something? <a href="https://github.com/humanfieldai/human-taxonomy/issues/new?template=propose-a-code.yml">Propose a code</a>.</div>`;
+  $("list").innerHTML = html || `<div class="empty">No class IDs match “${esc(q)}”. Missing something? <a href="https://github.com/insitu-media/human-taxonomy/issues/new?template=propose-a-code.yml">Propose a code</a>.</div>`;
   $("count").textContent = `${total} class ID${total === 1 ? "" : "s"}`;
 }
 

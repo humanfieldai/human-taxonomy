@@ -28,7 +28,7 @@ Browse every class ID at **[humanfield.ai](https://humanfield.ai)**.
 | [`dist/en/categories.txt`](dist/en/categories.txt) | `id<TAB>Category` | Top-level lists |
 
 ```bash
-curl -O https://raw.githubusercontent.com/humanfieldai/human-taxonomy/main/dist/en/taxonomy.json
+curl -O https://raw.githubusercontent.com/insitu-media/human-taxonomy/main/dist/en/taxonomy.json
 ```
 
 ## Categories
